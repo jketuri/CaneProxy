@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<page>
+<xml:useBean id="portal" class="FI.realitymodeler.portalbean.PortalBean"/>
+<xml:includeIf name="portal" property="state" value="login">
+<content name="a">
+	<headline>Login</headline>
+	<procedure name="portal" label="Login">
+		<record>
+			<username name="u">
+				<label>Username:</label>
+				<value><xml:getProperty name="portal" property="userParameter:u" placeholder="" remove="&#x0d;"/></value>
+			</username>
+			<password name="p">
+				<label>Password:</label>
+			</password>
+		</record>
+	</procedure>
+</content>
+</xml:includeIf>
+<xml:includeIf name="portal" property="state" value="entered">
+<content name="a">
+	<headline>Portal</headline>
+	<alternative>
+		<label>Messaging</label>
+		<name>msg</name>
+		<href><xml:getProperty name="portal" property="sessionIdLink" placeholder="" remove="&#x0d;"/></href>
+	</alternative>
+	<alternative>
+		<label>Directory</label>
+		<name>directory</name>
+		<href><xml:getProperty name="portal" property="sessionIdLink" placeholder="" remove="&#x0d;"/></href>
+	</alternative>
+<!--
+	<alternative>
+		<label>Contact</label>
+		<name>contact</name>
+	</alternative>
+	<alternative>
+		<label>Event</label>
+		<name>event</name>
+	</alternative>
+	<alternative>
+		<label>Journal</label>
+		<name>journal</name>
+	</alternative>
+	<alternative>
+		<label>To-do</label>
+		<name>todo</name>
+	</alternative>
+-->
+</content>
+</xml:includeIf>
+</page>

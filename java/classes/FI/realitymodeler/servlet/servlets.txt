@@ -1,0 +1,44 @@
+
+To modify fax or weather servlets you must have jdk1.1.6 environment and
+delivered classes-directory tree in corresponding classes-directory in
+your environment. In addition of java standard class library and copied
+classes directory you must have jgl3.1.0 (Java Generic Library from
+www.objectspace.com) and jsdk2.0 (java servlet development kit from
+java.sun.com) in class path.
+
+You must set environment variable JAVAHOME to home directory of jdk
+e.g. D:\jdk1.1.6. You must have libeay32.dll and ssleay32.dll in
+%JAVAHOME%\bin.
+
+you must have 'obj'-directory one level under JAVAHOME e.g. D:\obj.
+
+you must compile all java-files in
+
+classes\FI\ncscst
+
+classes\FI\ncscst\common
+
+and
+
+classes\FI\ncscst\servlet
+
+you must have Microsoft C++ installed, and give command
+
+nmake
+
+while in directories
+FI\ncscst
+
+(this makes own.dll and ssl.dll)
+and
+
+FI\ncscst\servlet
+(this makes servlet.dll)
+
+while in directory FI\ncscst\servlet
+you must run package.bat-file which should copy all needed
+files to 'ep'-directory one level under JAVAHOME e.g. D:\ep.
+
+Now you must run Java Install Shield program and open
+servlet.isj in FI\ncscst\servlet-directory
+and go through all steps to make setup.class-file.

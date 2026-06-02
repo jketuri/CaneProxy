@@ -1,0 +1,38 @@
+# Makefile for mingw32
+
+BIN := ../../bin
+ifdef D
+DEBUG := ../../debug
+DEBUG_C := -g
+OBJ := ../../debug
+else
+DEBUG :=
+DEBUG_C :=
+OBJ := ../../obj
+endif
+
+AS := as
+LD := ld
+COPY := cp
+DLLWRAP := dllwrap --add-stdcall-alias --driver-name=c++
+RMIC := $(JDKHOME)/bin/rmic
+JAVAC := $(JDKHOME)/bin/javac
+JAVAH := $(JDKHOME)/bin/javah
+NBS := $(JAVAHOME)/nbs/SDK/runtime
+OPENSSL := $(JAVAHOME)/openssl-engine-0.9.6a
+SSL_LIB := -L$(OPENSSL)/out -lssl -lcrypto
+LIB_INC := -lstdc++ -lmoldname -lcrtdll -lgdi32 -lwsock32 -lkernel32 -ladvapi32
+CPP := gcc -I"$(JDKHOME)/include" -I"$(JDKHOME)/include/win32" -I"$(NBS)" -I"$(OPENSSL)/outinc" -O3 $(DEBUG_C) -c
+
+vpath %.dll $(OBJ)
+vpath %.exe $(OBJ)
+vpath %.o $(OBJ)
+
+all:						pos_install.exe
+
+pos_install.exe:			$(OBJ)/pos_install.o
+	gcc -o "$(OBJ)/$@" $^ $(LIB_INC)
+	$(COPY) "$(OBJ)/$@" "$(BIN)/$@"
+
+$(OBJ)/%.o : %.cpp
+	$(CPP) -o $@ -c $<

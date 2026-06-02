@@ -1,0 +1,73 @@
+
+# Servlets saved by W3Server at Wed Aug 18 01:54:04 GMT+03:00 1999
+
+frame/core FI.realitymodeler.server.CoreServlet
+
+frame/proxy FI.realitymodeler.server.ProxyServlet
+
+hidden/CellularEngine FI.realitymodeler.cellular.CellularEngine :disabled
+	bindAddress="991113"
+
+hidden/Peer2Peer FI.realitymodeler.p2p.RemotePeer2PeerImpl :disabled
+
+hidden/RMIRegistry FI.realitymodeler.server.RMIRegistry :disabled
+
+hidden/basic FI.realitymodeler.server.BasicServlet
+
+hidden/digest FI.realitymodeler.server.DigestServlet
+
+hidden/enriched2html FI.realitymodeler.server.Enriched2Html
+
+hidden/enriched2plain FI.realitymodeler.server.Enriched2Plain
+
+hidden/html FI.realitymodeler.server.Plain2Html
+
+hidden/map FI.realitymodeler.server.ImageMapServlet
+
+hidden/mobile FI.realitymodeler.server.MobileServlet
+
+hidden/plain FI.realitymodeler.server.Html2Plain
+
+hidden/pp FI.realitymodeler.server.PrettyPrinter
+
+hidden/search FI.realitymodeler.server.SearchFilter
+
+hidden/ssi FI.realitymodeler.server.SSIServlet
+
+hidden/ttml FI.realitymodeler.cellular.Html2Ttml
+
+hidden/wml FI.realitymodeler.cellular.Html2Wml
+
+private/Content FI.realitymodeler.server.ContentEngine :disabled
+
+public/ClientRobot FI.realitymodeler.server.ClientRobot :disabled
+	directory="C:/server"
+
+public/Ldap FI.realitymodeler.server.LdapServlet
+
+public/Mail FI.realitymodeler.server.MailServlet
+
+public/News FI.realitymodeler.server.NewsServlet
+
+public/Upload FI.realitymodeler.server.W3Upload :disabled
+
+public/Wais FI.realitymodeler.server.WaisServlet
+
+public/auth FI.realitymodeler.server.AuthServlet
+
+public/cgi FI.realitymodeler.server.CGIServlet
+
+public/counter FI.realitymodeler.server.CounterFilter
+
+public/echo FI.realitymodeler.server.EchoServlet
+
+public/msg FI.realitymodeler.server.Messaging
+
+public/ringingTones FI.realitymodeler.server.RingingTones :disabled
+	directory="C:/rtones"
+	msisdn="991113"
+
+public/sm FI.realitymodeler.server.SMServlet :disabled
+	msisdn="991113"
+
+system/W3Manager FI.realitymodeler.server.W3Manager :disabled

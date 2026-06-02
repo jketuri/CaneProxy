@@ -1,0 +1,51 @@
+!select * from clients;
+create table clients
+	(name varchar(50) primary key,
+	address varchar(50),
+	phone varchar(50),
+	fax varchar(50),
+	bbs varchar(50),
+	emails varchar(255),
+	contact_persons varchar(255));
+!select * from translators;
+create table translators
+	(name varchar(50) primary key,
+	address varchar(50),
+	phone varchar(50),
+	fax varchar(50),
+	email varchar(50),
+	sources varchar(50),
+	targets varchar(50),
+	status varchar(20),
+	holiday double,
+	insurance double,
+	pension double,
+	soc_sec_company double,
+	soc_sec_personal double,
+	tax double,
+	vat double);
+!select * from works;
+create table works
+	(name varchar(50) primary key,
+	work_number varchar(20),
+	client_number varchar(50),
+	source varchar(8),
+	target varchar(8),
+	client_name varchar(50),
+	contact_person varchar(50),
+	translator_name varchar(50),
+	pricing_criteria varchar(20),
+	second_pricing_criteria varchar(20),
+	unit_price double,
+	second_unit_price double,
+	receive_date date,
+	deadline date,
+	delivery_date date,
+	file varchar(255),
+	format varchar(50),
+	size varchar(20),
+	payment double,
+	payment_number varchar(20),
+	payment_date date,
+	pay_brutto double,
+	pay_date date);

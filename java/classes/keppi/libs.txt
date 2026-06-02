@@ -1,0 +1,35 @@
+Java Mail
+http://java.sun.com/products/javamail/downloads/index.html
+
+Java Message Service
+http://java.sun.com/products/jms/docs.html
+
+Java Communication API
+https://cds.sun.com/is-bin/INTERSHOP.enfinity/WFS/CDS-CDS_SMI-Site/en_US/-/USD/ViewProductDetail-Start?ProductRef=JAVACOMM-3.0.1-LX-SP-G-F@CDS-CDS_SMI
+
+Apache Tomcat
+http://tomcat.apache.org/
+
+Apache Ant
+http://ant.apache.org/
+
+JDBM
+http://jdbm.sourceforge.net/
+http://sourceforge.net/projects/jdbm/
+
+Crimson
+http://xml.apache.org/crimson/
+
+Ubuntu Build Essential
+sudo apt-get install build-essential
+
+Ubuntu OpenSSL development
+https://help.ubuntu.com/community/OpenSSL
+sudo apt-get install libssl-dev
+
+Multi memory model development
+sudo apt-get install g++-multilib
+
+OpenSSL
+http://www.openssl.org/
+./Configure linux-x86_64

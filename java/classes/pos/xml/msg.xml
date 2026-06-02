@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<page>
+<xml:useBean id="msg" class="FI.realitymodeler.msgbean.MsgBean"/>
+<xml:includeIf name="msg" property="state" value="started">
+<content name="a">
+	<headline>Messaging</headline>
+	<procedure name="msg" label="Perform">
+		<record>
+			<keywords name="ks">
+				<label>Keywords:</label>
+				<value><xml:getProperty name="msg" property="keywords" placeholder="" remove="&#x0d;"/></value>
+			</keywords>
+			<category name="cy">
+				<label>Category:</label>
+				<choice>Inbox</choice>
+				<choice>Sent mail</choice>
+				<value><xml:getProperty name="msg" property="category" placeholder="" remove="&#x0d;"/></value>
+			</category>
+			<action name="a">
+				<label>Action:</label>
+				<choice>Get list</choice>
+				<choice>Compose</choice>
+				<value><xml:getProperty name="msg" property="userParameter:a" placeholder="" remove="&#x0d;"/></value>
+			</action>
+			<sessionid name="id"><xml:getProperty name="msg" property="sessionId" placeholder="" remove="&#x0d;"/></sessionid>
+		</record>
+	</procedure>
+</content>
+</xml:includeIf>
+<xml:includeIf name="msg" property="state" value="listing">
+<content name="a">
+	<headline><xml:getProperty name="msg" property="host" placeholder=""/></headline>
+	<xml:loop name="msg" property="msgItem" propertyElement="i" charLimit="1100">
+		<msgitem>
+			<date><xml:getProperty name="i" property="date" placeholder=""/></date>
+			<subject>
+				<value><xml:getProperty name="i" property="subject" placeholder=""/></value>
+				<link><xml:getProperty name="i" property="displayLink" placeholder=""/></link>
+			</subject>
+			<from>
+				<value><xml:getProperty name="i" property="from" placeholder=""/></value>
+				<link><xml:getProperty name="i" property="composeLink" placeholder=""/></link>
+			</from>
+		</msgitem>
+	</xml:loop>
+	<xml:excludeIf name="msg" property="loopEnded" value="true">
+		<link>
+			<label>Next</label>
+			<href><xml:getProperty name="msg" property="nextLink"/></href>
+		</link>
+	</xml:excludeIf>
+</content>
+</xml:includeIf>
+<xml:includeIf name="msg" property="state" value="displaying">
+<content name="a">
+	<headline><xml:getProperty name="msg" property="subject" placeholder=""/></headline>
+	<headers>
+		<date><xml:getProperty name="msg" property="date" placeholder=""/></date>
+		<subject><xml:getProperty name="msg" property="subject" placeholder=""/></subject>
+		<from>
+			<value><xml:getProperty name="msg" property="from" placeholder=""/></value>
+			<link><xml:getProperty name="msg" property="composeLink" placeholder=""/></link>
+		</from>
+	</headers>
+	<text>
+		<xml:getProperty name="msg" property="text" placeholder="" charLimit="1100"/>
+	</text>
+	<xml:excludeIf name="msg" property="charsEnded" value="true">
+		<link>
+			<label>More</label>
+			<href><xml:getProperty name="msg" property="moreLink"/></href>
+		</link>
+	</xml:excludeIf>
+</content>
+</xml:includeIf>
+<xml:includeIf name="msg" property="state" value="composing">
+<content name="a">
+	<headline><xml:getProperty name="msg" property="from" placeholder="Compose"/></headline>
+	<procedure name="msg" label="Send">
+		<record>
+			<to name="to">
+				<label>To:</label>
+				<value><xml:getProperty name="msg" property="fromAddress" placeholder="" remove="&#x0d;"/></value>
+			</to>
+			<cc name="cc">
+				<label>CC:</label>
+				<value><xml:getProperty name="msg" property="userParameter:cc" placeholder="" remove="&#x0d;"/></value>
+			</cc>
+			<bcc name="bc">
+				<label>BCC:</label>
+				<value><xml:getProperty name="msg" property="userParameter:bc" placeholder="" remove="&#x0d;"/></value>
+			</bcc>
+			<subject name="sj">
+				<label>Subject:</label>
+				<value><xml:getProperty name="msg" property="subject" placeholder="" remove="&#x0d;"/></value>
+			</subject>
+			<sessionid name="id"><xml:getProperty name="msg" property="sessionId" placeholder="" remove="&#x0d;"/></sessionid>
+		</record>
+		<textarea name="t"/>
+	</procedure>
+</content>
+</xml:includeIf>
+</page>

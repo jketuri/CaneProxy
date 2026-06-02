@@ -1,0 +1,35 @@
+
+# makefile for Mac
+
+BIN=$(JAVAHOME)/bin
+ifdef D
+DEBUG=$(JAVAHOME)/debug
+DEBUG_C=-g
+OBJ=$(JAVAHOME)/debug
+else
+DEBUG=
+DEBUG_C=
+OBJ=$(JAVAHOME)/obj
+endif
+
+RMIC=$(JAVA_HOME)/bin/rmic
+JAVAC=$(JAVA_HOME)/bin/javac
+JAVAH=$(JAVA_HOME)/bin/javah
+CLL=g++ -m64 -I$(JAVA_INCLUDE) -O3 -c $(DEBUG_C) -o $@ $<
+
+all:                                             $(BIN)/libFI_realitymodeler_native.jnilib
+
+$(BIN)/libFI_realitymodeler_native.jnilib:       $(OBJ)/W3Server.o $(OBJ)/Native.o
+	g++ -m64 -o $@ -dynamiclib -framework JavaVM $^
+	ls -l $@
+
+$(OBJ)/W3Server.o:                               W3Server.cpp W3Server.java
+	$(JAVAH) -jni FI.realitymodeler.server.W3Server
+	$(CLL)
+
+$(OBJ)/Native.o:                                 Native.cpp Native.h Native.java
+	$(JAVAH) -jni FI.realitymodeler.server.Native
+	$(CLL)
+
+$(OBJ)/%.o : %.cpp
+	$(CLL)

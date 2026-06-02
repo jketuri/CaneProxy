@@ -1,0 +1,113 @@
+PALETTE DESCRIPTION VERSION 3
+Palette {
+  sunsoft.jws.visual.rt.shadow.GBPanelShadow {
+    description "Gridbag Layout Panel"
+    icon ../lib/visual/images/palette/panel.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.LabelShadow {
+    description "Text Label"
+    icon ../lib/visual/images/palette/label.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.ButtonShadow {
+    description "Text Button"
+    icon ../lib/visual/images/palette/button.gif
+  }
+  sunsoft.jws.visual.rt.shadow.ImageLabelShadow {
+    description "Image Label"
+    icon ../lib/visual/images/palette/imagelabel.gif
+  }
+  sunsoft.jws.visual.rt.shadow.ImageButtonShadow {
+    description "Image Button"
+    icon ../lib/visual/images/palette/imagebutton.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.TextFieldShadow {
+    description "Single-line TextField"
+    icon ../lib/visual/images/palette/textfield.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.TextAreaShadow {
+    description "Multi-line TextField"
+    icon ../lib/visual/images/palette/text.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.CheckboxShadow {
+    description "Checkbox/Radio Button"
+    icon ../lib/visual/images/palette/checkbox.gif
+  }
+  sunsoft.jws.visual.rt.shadow.CheckboxPanelShadow {
+    description "Radio Button Panel"
+    icon ../lib/visual/images/palette/radiopanel.gif
+  }
+  sunsoft.jws.visual.rt.shadow.OwnRadioButtonPanelShadow {
+    description "Own Radio Button Panel"
+    icon ../lib/visual/images/palette/radiopanel.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.ListShadow {
+    description List
+    icon ../lib/visual/images/palette/listbox.gif
+  }
+  sunsoft.jws.visual.rt.shadow.ColumnListShadow {
+    description "Multiple Column List"
+    icon ../lib/visual/images/palette/dblist.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.ChoiceShadow {
+    description Choice
+    icon ../lib/visual/images/palette/optionmenu.gif
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.ScrollbarShadow {
+    description Scrollbar
+    icon ../lib/visual/images/palette/vsbar.gif
+  }
+  sunsoft.jws.visual.rt.shadow.FlowPanelShadow {
+    description "Flow Layout Panel"
+    icon ../lib/visual/images/palette/flowpanel.gif
+  }
+  sunsoft.jws.visual.rt.shadow.BorderPanelShadow {
+    description "Border Layout Panel"
+    icon ../lib/visual/images/palette/borderpanel.gif
+  }
+  sunsoft.jws.visual.rt.shadow.CardPanelShadow {
+    description "Card Layout Panel"
+    icon ../lib/visual/images/palette/card.gif
+  }
+  sunsoft.jws.visual.rt.shadow.TabbedFolderShadow {
+    description "Tabbed Folder Panel"
+    icon ../lib/visual/images/palette/tabfolder.gif
+  }
+  sunsoft.jws.visual.rt.shadow.LabelBarShadow {
+    description "Labeled Bar"
+    icon ../lib/visual/images/palette/labelbar.gif
+  }
+}
+
+PaletteMenu {
+  sunsoft.jws.visual.rt.shadow.VJCanvasShadow {
+    description Canvas
+    text Canvas
+  }
+  sunsoft.jws.visual.rt.shadow.GenericComponentShadow {
+    description "Generic Component"
+    text Generic
+  }
+  sunsoft.jws.visual.rt.shadow.TextListShadow {
+    description "Text List"
+    text "Text List"
+  }
+  sunsoft.jws.visual.rt.shadow.MultiLineLabelShadow {
+    description "Multi-line Label"
+    text "Multi-line Label"
+  }
+}
+
+PaletteWindow {
+  sunsoft.jws.visual.rt.shadow.java.awt.FrameShadow {
+    description "Empty Frame"
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.DialogShadow {
+    description "Empty Dialog"
+  }
+  sunsoft.jws.visual.rt.shadow.java.awt.FileDialogShadow {
+    description "File Dialog"
+  }
+  sunsoft.jws.visual.rt.shadow.GenericWindowShadow {
+    description "Generic Window"
+  }
+}

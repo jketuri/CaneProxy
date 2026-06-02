@@ -1,0 +1,48 @@
+
+# Makefile for mingw32
+
+BIN := ../../../../bin
+ifdef D
+DEBUG := ../../../../debug
+DEBUG_C := -g
+OBJ := ../../../../debug
+else
+DEBUG :=
+DEBUG_C :=
+OBJ := ../../../../obj
+endif
+
+AS := as
+LD := ld
+COPY := cp
+DLLWRAP := dllwrap --add-stdcall-alias --driver-name=c++ --verbose
+RMIC := $(JDKHOME)/bin/rmic
+JAVAC := $(JDKHOME)/bin/javac
+JAVAH := $(JDKHOME)/bin/javah
+NBS := $(JAVAHOME)/nbs/SDK/runtime
+OPENSSL := $(JAVAHOME)/openssl-0.9.6c
+SSL_LIB := -L$(OPENSSL)/out -lssl -lcrypto
+LIB_INC := -lstdc++ -lmoldname -lcrtdll -lgdi32 -lwsock32 -lkernel32 -ladvapi32 -lole32 -loleaut32 -luuid
+CPP := g++ -I"$(JDKHOME)/include" -I"$(JDKHOME)/include/win32" -I"$(NBS)" -I"$(OPENSSL)/outinc" -O3 $(DEBUG_C) -c
+
+vpath %.dll $(OBJ)
+vpath %.exe $(OBJ)
+vpath %.o $(OBJ)
+
+all:								install.exe FI_realitymodeler_servlet.dll
+
+install.exe:						$(OBJ)/install.o
+	g++ -o "$(OBJ)/$@" $^ $(LIB_INC)
+	$(COPY) "$(OBJ)/$@" "$(BIN)/$@"
+
+FI_realitymodeler_servlet.dll:		$(OBJ)/WordController.o
+	$(DLLWRAP) -o "$(OBJ)/$@" --output-def servlet.def $^ $(LIB_INC)
+	$(COPY) "$(OBJ)/$@" "$(BIN)/$@"
+
+$(OBJ)/WordController.o:			WordController.cpp WordController.java
+	$(JAVAC) WordController.java
+	$(JAVAH) -jni FI.realitymodeler.servlet.WordController
+	$(CPP) -fvtable-thunks -o $@ -c $<
+
+$(OBJ)/%.o : %.cpp
+	$(CPP) -o $@ -c $<

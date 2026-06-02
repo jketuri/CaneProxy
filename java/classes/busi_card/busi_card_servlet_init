@@ -1,0 +1,37 @@
+public/busi_card		FI.realitymodeler.xml.XmlTemplates
+	directory=C:/server/xml
+	defaultTemplate=busi_card.wml
+	ldap:attributeAlias:a=o
+	ldap:attributeAlias:b=cn
+	ldap:attributeAlias:c=title
+	ldap:attributeAlias:d=ou
+	ldap:attributeAlias:e=street
+	ldap:attributeAlias:f=telephoneNumber
+	ldap:attributeAlias:g=internationalISDNNumber
+	ldap:attributeAlias:h=facsimileTelephoneNumber
+	ldap:attributeAlias:i=registeredAddress
+	ldap:attributeAlias:j=seeAlso
+	ldap:attributeAlias:k=description
+	ldap:attributeAlias:l=l
+	ldap:attributeAlias:m=userPassword
+	ldap:custom:useSelectionList=true
+	ldap:dnPattern="cn={cn}"
+	ldap:environment:java.naming.provider.url="ldap://localhost:389/o=realitymodeler,c=FI"
+	ldap:environment:java.naming.security.principal="cn=n n,o=realitymodeler,c=FI"
+	ldap:environment:java.naming.security.credentials=secret
+	ldap:environment:java.naming.security.authentication=simple
+	ldap:freeSearchFilterPattern="(&(objectClass={objectClass})(|(cn={}*)(title={})(telephoneNumber={})(internationalISDNNumber={})))"
+	ldap:objectClass="top,person,organizationalPerson"
+	ldap:objectParameter=o
+	ldap:parameterAlias:cn="Employee name"
+	ldap:parameterAlias:title="Title"
+	ldap:parameterAlias:u=username
+	ldap:parameterAlias:p=password
+	ldap:parameterAlias:r=retype
+	ldap:parameterAlias:x=skipNumber
+	ldap:parameterAlias:y=searchAttribute
+	ldap:parameterAlias:z=searchString
+	ldap:passwordAttribute=userPassword
+	ldap:searchFilterPattern:cn="(&(objectClass={objectClass})(cn={}*))"
+	ldap:snFromCn=true
+	ldap:sortAttributes=cn

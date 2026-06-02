@@ -1,0 +1,1 @@
+export CATALINA_HOME=$HOME/KeppiProxy

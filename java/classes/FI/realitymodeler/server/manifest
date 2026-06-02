@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+Main-Class: FI.realitymodeler.server.W3Server
+Class-Path: FI_realitymodeler.jar
+  FI_realitymodeler_cellular.jar
+  FI_realitymodeler_common.jar
+  FI_realitymodeler_p2p.jar
+  FI_realitymodeler_sasl.jar
+  FI_realitymodeler_server.jar
+  FI_realitymodeler_sql.jar
+  javax.mail.jar
+  jdbm-1.0.jar
+  jms.jar
+  servlet-api.jar
+  tomcat-juli.jar

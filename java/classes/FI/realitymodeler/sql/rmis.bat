@@ -1,0 +1,1 @@
+rmic -d "%javahome%\classes" FI.realitymodeler.sql.BridgeImpl FI.realitymodeler.sql.RemoteConnectionImpl FI.realitymodeler.sql.RemoteDatabaseMetaDataImpl FI.realitymodeler.sql.RemoteDriverImpl FI.realitymodeler.sql.RemoteResultSetImpl FI.realitymodeler.sql.RemoteResultSetMetaDataImpl FI.realitymodeler.sql.RemoteStatementImpl FI.realitymodeler.sql.RemoteStreamImpl

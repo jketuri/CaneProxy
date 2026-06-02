@@ -1,0 +1,19 @@
+
+# charset table
+
+# charset name				code
+big5					=	0x07ea
+iso-10646-ucs-2			=	0x03e8
+iso-8859-1				=	0x04
+iso-8859-2				=	0x05
+iso-8859-3				=	0x06
+iso-8859-4				=	0x07
+iso-8859-5				=	0x08
+iso-8859-6				=	0x09
+iso-8859-7				=	0x0a
+iso-8859-8				=	0x0b
+iso-8859-9				=	0x0c
+shift_JIS				=	0x11
+us-ascii				=	0x03
+utf-8					=	0x6a
+gsm-default-alphabet	=	0xff

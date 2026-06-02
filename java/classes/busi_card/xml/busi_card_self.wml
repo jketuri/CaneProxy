@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+<xml:useBean id="busi_card" class="FI.realitymodeler.ldapbean.LdapBean"/>
+<template>
+	<do type="prev">
+		<prev/>
+	</do>
+</template>
+<xml:includeIf name="busi_card" property="result" value="foundOne">
+	<card id="a" newcontext="true">
+		<p>
+			Message: <xml:getProperty name="busi_card" property="attribute:l" placeholder="" pattern="&lt;input name=&quot;l&quot; value=&quot;{}&quot;/&gt;" remove="&#x0d;"/><br/>
+			<xml:excludeIf name="busi_card" property="activeDirectory" value="true">
+				New password: <input name="m" type="password"/><br/>
+				Retype password: <input name="r" type="password"/><br/>
+			</xml:excludeIf>
+			<do type="accept" label="Change">
+				<go method="get" href="busi_card_change.wml">
+					<xml:getProperty name="busi_card" property="attribute:b" placeholder="" pattern="&lt;postfield name=&quot;b&quot; value=&quot;{}&quot;/&gt;"/>
+					<xml:getProperty name="busi_card" property="userParameter:p" placeholder="" pattern="&lt;postfield name=&quot;p&quot; value=&quot;{}&quot;/&gt;"/>
+					<postfield name="l" value="$(l)"/>
+					<postfield name="m" value="$(m)"/>
+					<postfield name="r" value="$(r)"/>
+				</go>
+			</do>
+		</p>
+	</card>
+</xml:includeIf>
+<xml:excludeIf name="busi_card" property="result" value="foundOne">
+	<card id="c">
+		<p>
+			Employee name: <xml:getProperty name="busi_card" property="userParameter:b" placeholder="" pattern="&lt;input name=&quot;b&quot; value=&quot;{}&quot;/&gt;"/><br/>
+			Password: <input name="p" type="password"/><br/>
+			<do type="accept" label="Search">
+				<go method="get" href="busi_card_self.wml">
+					<postfield name="b" value="$(b)"/>
+					<postfield name="p" value="$(p)"/>
+				</go>
+			</do>
+		</p>
+	</card>
+</xml:excludeIf>
+</wml>

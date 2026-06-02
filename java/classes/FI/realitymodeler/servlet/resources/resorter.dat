@@ -1,0 +1,458 @@
+1001  30.00   49.00 Abadan Iran
+1002  57.00   -3.00 Aberdeen
+1003   5.16   -3.58 Abidjan
+1004  24.28   54.23 Abu Dhabi (Dubai)
+1005  18.00 -101.00 Acapulco
+1006   5.00    0.00 Accra Ghana
+1007   9.02   38.42 Addis Abeba
+1008 -35.00  138.00 Adelaide
+1009  41.00    8.00 Ajaccio (Korsika)
+1010  30.00   30.00 Alexandria
+1011  36.42    3.08 Alger
+1012  37.00   -8.00 Algarve
+1013  37.00   -1.00 Alicante
+1014 -24.00  134.00 Alice Springs
+1015  32.00   35.52 Amman Jordanien
+1016  53.23    4.54 Amsterdam
+1017  56.00 -152.00 Anchorage
+1018  43.30   13.00 Ancona
+1019  39.00   32.00 Ankara
+1020  36.42   30.44 Antalya
+1021  51.13    4.25 Antwerpen
+1022  70.00   40.00 Archangelsk
+1023  13.00   41.00 Asmara Eritrea
+1024 -21.30  -58.00 Asuncion
+1025  27.00   31.00 Asyut
+1026  37.58   23.46 Athen
+1027  33.50  -84.24 Atlanta
+1028 -37.00  175.00 Auckland
+1029  33.20   44.30 Bagdad Irak
+1030 -12.00   40.00 Bahia
+1031  25.00   51.00 Bahrain
+1032  40.00   51.00 Baku
+1033  38.00  -77.00 Baltimore
+1034  13.45  100.35 Bangkok
+1035  13.00  -59.00 Barbados
+1036  41.21    2.10 Barcelona
+1037  47.35    7.35 Basel
+1038  32.00   50.00 Basra Irak
+1039  34.00   35.00 Beirut Libanon
+1040  55.00   -8.00 Belfast
+1041  44.50   20.37 Belgrad
+1042  60.23    5.27 Bergen
+1043  52.32   13.24 Berlin
+1044  47.00    8.00 Bern
+1045  43.00   -3.00 Bilbao
+1046  53.30   -1.55 Birmingham
+1047  35.00  -83.00 Birmingham (USA)
+1048  61.50   22.00 Björneborg
+1049  67.00   15.00 Bodö
+1050   4.34  -74.00 Bogota
+1051  44.00   11.00 Bologna
+1052  20.00   73.00 Bombay
+1053  51.00    7.00 Bonn
+1054  44.50   -0.36 Bordeaux
+1055  42.20  -71.00 Boston
+1056  51.00   -2.00 Bournemouth
+1057 -15.00  -48.00 Brasilia
+1058  48.00   17.00 Bratislava
+1059  53.00    9.00 Bremen
+1060  53.30    9.00 Bremerhaven
+1061  48.00   -4.00 Brest
+1062 -28.00  152.00 Brisbane
+1063  51.26   -2.35 Bristol
+1064  51.00    3.00 Brugge
+1065  5.00   115.00 Brunei
+1066  50.51    4.01 Bryssel
+1067  47.29   19.05 Budapest
+1068 -34.30  -58.20 Buenos Aires
+1069  43.00  -78.00 Buffalo
+1070  44.27   26.10 Bukarest
+1071  42.30   27.00 Burgas (Sv Havet)
+1072  36.30   -6.00 Cadiz
+1073  39.00    9.00 Cagliari (Sardinien)
+1074 -17.00  145.00 Cairns
+1075  51.00 -113.00 Calgary
+1076  22.00   88.00 Calkutta
+1077 -36.00  149.00 Canberra
+1078  43.30    7.00 Cannes
+1079  10.00  -67.00 Caracas
+1080  51.30   -3.00 Cardiff
+1081  33.00   -7.00 Casablanca
+1082  37.31   15.04 Catania (Sicilien)
+1083  49.00  135.00 Chabarovsk
+1084  50.00   36.00 Charkov
+1085  33.00  -80.00 Charleston
+1086  35.00  -81.00 Charlotte
+1087  41.45  -87.40 Chicago
+1088 -43.00  173.00 Christchurch
+1089  39.00  -84.00 Cincinatti
+1090  41.30  -82.00 Cleveland
+1091   6.56   79.58 Colombo (Sri Lanka)
+1092  44.14   28.38 Constanta (Sv Havet)
+1093  38.00   -5.00 Cordoba
+1094  52.00   -8.30 Cork
+1095  52.30   -1.30 Coventry
+1096  23.00   90.00 Dacca
+1097  59.00   23.00 Dagö
+1098  14.34  -17.29 Dakar
+1099  32.50  -96.50 Dallas
+1100  33.40   36.18 Damaskus Syrien
+1101  -7.00   39.00 Dar Es Salaam
+1102 -12.00  131.00 Darwin
+1103  -9.00  135.00 Denpasar (Bali)
+1104  39.45 -105.00 Denver
+1105  42.00  -83.00 Detroit
+1106  47.00    5.00 Dijon
+1107  -6.09  106.49 Djakarta
+1108  51.30    7.00 Dortmund
+1109  51.00   14.00 Dresden
+1110  53.20   -6.18 Dublin
+1111  43.00   18.00 Dubrovnik
+1112  56.30   -3.00 Dundee
+1113 -47.00  170.00 Dunedin
+1114 -30.00   30.00 Durban
+1115  51.15    6.46 Düsseldorf
+1116  55.57   -3.12 Edinburgh
+1117  54.00 -113.00 Edmonton
+1118  29.30   34.56 Eilat
+1119  51.26    5.30 Eindhoven
+1120  32.00 -117.00 El Paso
+1121  51.00   11.00 Erfurt
+1122  55.30    8.30 Esbjerg
+1123 -19.00  175.00 Fidji
+1124  43.47   11.15 Florens
+1125  41.00   15.00 Foggia
+1126  12.00   15.00 Fort Lamy Tsad
+1127  50.07    8.40 Frankfurt
+1128  57.30   10.30 Fredrikshamn
+1129   8.00  -13.00 Free Town
+1130 -33.00  115.00 Freemantle
+1131  48.00    8.00 Freiburg
+1132  32.41  -16.46 Funchal (Madeira)
+1133  13.00  -15.00 Gambia
+1134  32.00   34.00 Gaza
+1135  54.00   18.30 Gdansk
+1136  54.30   18.30 Gdynia
+1137  46.12    6.09 Geneve
+1138  44.30    9.00 Genua
+1139  42.00    3.00 Gerona (Costa Brava)
+1140  36.00   -5.30 Gibraltar
+1141  43.30   -5.30 Gijon
+1142  56.00   -4.00 Glasgow
+1143  15.00   74.00 Goa
+1144  55.00   43.00 Gorkij
+1145  47.00   15.00 Graz
+1146  45.00    5.30 Grenoble
+1147  53.00    7.00 Groningen
+1148  14.00  -90.00 Guatemala
+1149  49.30   -2.30 Guernsey
+1150  52.00    4.30 Haag
+1151  33.00   35.00 Haifa Israel
+1152  53.30   10.00 Hamburg
+1153  70.30   24.00 Hammerfest
+1154  52.23    9.43 Hannover
+1155  21.00  105.00 Hanoi
+1156 -17.50   31.03 Harare
+1157  23.08  -82.22 Havanna
+1158  49.30    9.00 Heidelberg
+1159  60.15   25.03 Helsingfors
+1160  56.00   12.30 Helsingör
+1161  35.00   20.12 Heraklion (Kreta)
+1162  34.00  133.00 Hiroshima
+1163  22.11  114.14 Hongkong
+1164  30.00  -96.00 Houston
+1165  16.00  117.00 Hue
+1166  54.00   -0.30 Hull
+1167  40.00  -86.00 Indianapolis
+1168  47.00   11.00 Innsbruck
+1169  57.00   -4.00 Inverness
+1170  53.00  104.00 Irkutsk
+1171  41.00   29.00 Istanbul
+1172  62.00  130.00 Jakutsk
+1173  45.00   34.00 Jalta (Krim)
+1174  21.29   39.16 Jeddah
+1175  49.13   -2.07 Jersey
+1176  32.00   35.00 Jerusalem
+1177 -25.00   28.00 Johannesburg
+1178  62.00   26.00 Jyväskylä
+1179  35.00   70.00 Kabul
+1180  30.01   31.14 Kairo
+1181   0.00   33.00 Kampala
+1182  22.00  115.00 Kanton
+1183 -54.00  -67.00 Kap Horn
+1184 -33.59   18.36 Kapstaden
+1185  24.53   67.00 Karachi
+1186  49.00    8.00 Karlsruhe
+1187  51.00    9.30 Kassel
+1188  55.00   24.00 Kaunas
+1189  68.00   24.00 Kemi
+1190  15.31   32.35 Khartoum
+1191  54.00   10.00 Kiel
+1192  50.00   30.00 Kiev
+1193  18.00  -76.50 Kingston Jamaica
+1194  39.00  -96.00 Kansas City
+1195  35.00  135.00 Kobe
+1196  64.00   23.00 Kokkola
+1197  50.00   20.00 Krakow
+1198  58.00    8.00 Kristiansand
+1199  63.00    8.00 Kristiansund
+1200   4.00  102.00 Kuala Lampur
+1201  63.00   28.00 Kuopio
+1202  30.00   48.00 Kuwait City
+1203  51.00    7.00 Köln
+1204  55.41   12.44 Köpenhamn
+1205  43.00    8.00 La Coruna
+1206   6.25    3.27 Lagos
+1207  37.00   -9.00 Lagos (Algarve)
+1208  35.00   33.35 Larnaca (Cypern)
+1209  28.10  -15.00 Las Palmas
+1210  36.00 -115.00 Las Vegas
+1211  46.30    6.30 Lausanne
+1212  49.30    0.00 Le Havre
+1213  48.00    0.00 Le Mans
+1214  54.00   -1.30 Leeds
+1215  52.30   -1.00 Leicester
+1216  51.00   12.00 Leipzig
+1217  60.00   -1.00 Lerwick (Shetl.öar.)
+1218  50.30    5.30 Liegé
+1219  56.30   21.30 Liepaja
+1220  50.30    3.00 Lille
+1221  61.00   10.30 Lillehammer
+1222 -12.00  -77.00 Lima
+1223  53.00   -9.00 Limerick
+1224  46.00    1.00 Limoges
+1225  48.00   14.00 Linz
+1226  38.42   -9.10 Lissabon
+1227  53.30   -3.00 Liverpool
+1228  46.00   14.30 Ljubljana
+1229  51.30   -0.05 London
+1230  55.00   -7.00 Londonderry
+1231  34.00 -118.10 Los Angeles
+1232  -8.58   13.09 Luanda
+1233  51.00   23.00 Lublin
+1234  49.30    6.00 Luxemburg
+1235  45.46    4.50 Lyon
+1236  13.00   80.00 Madras
+1237  40.25   -3.45 Madrid
+1238  52.00   12.00 Magdeburg
+1239  -5.00  120.00 Makassa (Sula Wesi)
+1240  36.43   -4.23 Malaga
+1241  12.00  -85.00 Managua
+1242  -4.00  -60.00 Manaus (Amazonas)
+1243  53.30   -2.15 Manchester
+1244  22.00   96.00 Mandalaj
+1245  14.40  121.03 Manilla
+1246  60.06   19.55 Mariehamn
+1247  43.30    5.30 Marseille
+1248  15.00  -62.00 Martinique
+1249  20.00 -155.00 Maui Hawaii
+1250   7.00  -76.00 Medellin
+1251  22.00   40.00 Mekka
+1252 -38.00  145.00 Melbourne
+1253  35.00  -90.00 Memphis
+1254  38.00   15.30 Messina (Sicilien)
+1255  19.20  -99.10 Mexico City
+1256  25.52  -80.15 Miami
+1257  54.30   -1.30 Middlesbrough
+1258  45.28    9.10 Milano
+1259  45.00  -93.20 Minneapolis
+1260  54.00   28.00 Minsk
+1261  31.00  -87.00 Mobile
+1262   2.00   45.00 Mogadiscio
+1263  44.00    7.00 Monaco
+1264   7.00  -10.00 Monrovia
+1265 -36.00  -55.00 Montevideo
+1266  43.37    3.52 Montpellier
+1267  55.45   37.35 Moskva
+1268  48.08   11.33 München
+1269  69.00   33.00 Murmansk
+1270  33.00  130.00 Nagasaki
+1271  35.00  137.00 Nagoya
+1272  -1.20   36.50 Nairobi
+1273  49.00    6.00 Nancy
+1274  32.00  118.00 Nanking
+1275  47.00   -1.30 Nantes
+1276  68.30   18.30 Narvik
+1277  36.00  -87.00 Nashville
+1278  25.00  -77.00 Nassau (Bahamas)M
+1279  37.00   25.30 Naxos (Grek. övärld)
+1280  41.00   14.30 Neapel
+1281  28.35   77.12 New Dehli
+1282  30.00  -90.00 New Orleans
+1283  40.45  -74.00 New York
+1284  55.00   -1.30 Newcastle
+1285  43.42    7.14 Nice
+1286  35.00   33.00 Nicosia (Cypern)
+1287  52.00    6.00 Nijmegen
+1288  52.38    1.17 Norwich
+1289  53.00   -1.00 Nottingham
+1290  55.00   83.00 Novosibirsk
+1291  49.26   11.05 Nürnberg
+1292  37.00 -122.00 Oakland
+1293  55.30   10.20 Odense
+1294  46.00   31.00 Odessa
+1295  35.00  -97.00 Oklahoma City
+1296  42.00  -96.00 Omaha
+1297  51.00    3.00 Oostende
+1298  41.00   -9.00 Oporto
+1299  34.30  135.00 Osaka
+1300  59.53   10.52 Oslo
+1301  52.00    8.00 Osnabruck
+1302  45.19  -75.40 Ottawa
+1303  51.30   -1.30 Oxford
+1304  38.00   13.00 Palermo (Sicilien)
+1305  40.00    3.35 Palma (Mallorca)
+1306   9.00  -80.00 Panama
+1307  48.50    2.20 Paris
+1308   0.00  100.00 Pedang (Sumatra)
+1309  40.00  117.00 Peking
+1310  43.00    3.00 Perpignan
+1311 -32.00  115.00 Perth
+1312  42.30   14.00 Pescara
+1313  40.00  -75.00 Philadelphia
+1314  33.00 -113.00 Phoenix
+1315  49.00   13.00 Pilsen
+1316  43.30   10.30 Pisa
+1317  50.30   -4.00 Plymouth
+1318  12.00  105.00 Pnom-Penh
+1319  18.00  -73.00 Port au-Prince Haiti
+1320 -51.00  -58.00 Port Stanley
+1321  51.00   -1.00 Portsmouth
+1322  52.30   17.00 Poznan
+1323  50.05   14.22 Prag
+1324 -26.00   28.00 Pretoria
+1325  45.00   14.00 Pula
+1326  39.00  125.30 Pyongyang
+1327  47.00  -72.00 Quebec
+1328   0.00  -78.00 Quito
+1329  34.00   -7.00 Rabat
+1330  16.00  105.00 Rangoon
+1331  51.30   -1.00 Reading
+1332  38.00   15.30 Reggio de Calabria
+1333  49.00    4.00 Reims
+1334  48.00   -1.30 Rennes
+1335  64.10  -22.00 Reykjavik
+1336  36.15   28.10 Rhodos
+1337  57.00   24.00 Riga
+1338  26.00   47.00 Rijad Saudiarabien
+1339  44.00   12.30 Rimini
+1340 -23.00  -43.12 Rio de Janiero
+1341  41.54   12.30 Rom
+1342  55.30   12.00 Roskilde
+1343  54.00   12.00 Rostock
+1344  52.00    5.00 Rotterdam
+1345  66.30   26.00 Rovaniemi
+1346  55.00   15.00 Rönne (Bornholm)
+1347  11.00  107.00 Saigon
+1348  45.30    4.30 Saint Ètienne
+1349  38.00  -90.00 Saint Louis
+1350  41.00 -103.00 Salt Lake City
+1351  37.35 -122.30 San Fransisco
+1352  18.29  -66.06 San Juan Puerto Rico
+1353  44.00   12.30 San Marino
+1354  44.00    8.00 San Remo
+1355  13.40  -89.20 San Salvador
+1356  18.00  -70.00 Santa Domingo
+1357  36.00 -106.00 Santa Fe
+1358 -34.00  -72.00 Santiago
+1359 -22.00  -47.00 Sao Paulo
+1360  43.00  142.00 Sapporo
+1361  44.00   18.30 Sarajevo
+1362  53.00 -107.00 Saskatoon
+1363  54.30   13.30 Sassnitz
+1364  32.00  -82.00 Savannah
+1365  47.41 -122.15 Seattle
+1366  37.31  127.06 Seuol
+1367  -5.00   55.00 Seyshellerna
+1368  31.00  122.00 Shanghai
+1369  53.00   -1.30 Sheffield
+1370   1.68  103.50 Singapore
+1371  57.30   10.30 Skagen
+1372  38.30   27.00 Smyrna
+1373  42.45   23.20 Sofia
+1374  51.00   -1.00 Southampton
+1375  27.00   22.30 Sparta
+1376  48.00 -116.00 Spokane
+1377  46.30   10.00 St Moritz
+1378  59.55   30.20 St. Petersburg
+1379  59.00    6.00 Stavanger
+1380  53.00   -2.00 Stoke on Trent
+1381  48.30    8.00 Strasbourg
+1382  48.46    9.10 Stuttgart
+1383  55.00   -2.00 Sunderland
+1384  -8.00  113.00 Surabaja
+1385  51.30   -4.00 Swansea
+1386 -33.53  151.10 Sydney
+1387  25.02  121.30 Taipei (Taiwan)
+1388  59.30   24.30 Tallin
+1389  61.30   24.00 Tammerfors
+1390  28.00  -82.00 Tampa
+1391 -19.00   47.00 Tananariv Madagaskar
+1392  40.30   17.00 Taranto
+1393  41.00   70.00 Tasjkent
+1394  14.10  -87.00 Tegucigalpa
+1395  32.04   34.48 Tel-Aviv
+1396  35.00   52.00 Theheran Iran
+1397  41.00   23.00 Thessaloniki
+1398  41.00   20.00 Tirana (Albanien)
+1399  10.00  -62.00 Tobago
+1400  35.34  139.45 Tokyo
+1401  43.39  -79.20 Toronto
+1402  43.00    1.00 Toulouse
+1403  45.39   13.45 Trieste
+1404  10.00  -62.00 Trinidad
+1405  32.49   13.07 Tripoli
+1406  69.30   19.00 Tromsö
+1407  63.25   10.25 Trondheim
+1408  32.14 -110.59 Tucson
+1409  36.50   10.11 Tunis
+1410  45.00    8.00 Turin
+1411  48.00  107.00 Ulan Bator
+1412  65.00   25.30 Uleåborg
+1413  52.00    5.00 Utrecht
+1414  39.27   -0.23 Valencia
+1415  41.30   -5.00 Valladolid
+1416  35.54   14.30 Valetta
+1417 -33.00  -72.00 Valparaiso
+1418  49.20 -123.10 Vancouver
+1419  63.00   22.00 Vasa
+1420  45.27   12.20 Venedig
+1421  45.00   11.00 Verona
+1422  54.30   25.00 Vilnius
+1423  49.00   45.00 Volgograd
+1424  52.35   21.00 Warszawa
+1425  38.52  -77.00 Washington
+1426 -42.00  175.00 Wellington
+1427  48.12   16.22 Wien
+1428  50.00    8.30 Wiesbaden
+1429  50.00  -97.00 Winnipeg
+1430  53.00   19.00 Wisla
+1431  30.30  114.00 Wuhan
+1432  35.00  139.45 Yokohama
+1433  54.00   -1.00 York
+1434  46.00   16.00 Zagreb
+1435  41.30   -1.00 Zaragoza
+1436  47.25    8.35 Zurich
+1437  50.30   12.30 Zwickau
+1438  60.27   22.14 Åbo
+1439  57.00   10.00 Ålborg
+1440  62.30    6.00 Ålesund
+1441  56.10   10.12 Århus
+1442  58.30   23.00 Ösel
+1443  38.00   -6.00 Sevilla
+1444  39.30   19.30 Korfu
+1445  50.30    7.30 Koblenz
+1446  59.28   18.12 Stockholm
+1447  50.0   137.00 Amursk
+1448  37.00   -8.00 Faro
+1449  47.50   13.00 Salzburg
+1450  44.00   18.30 Tula
+1451  52.00    8.00 Kamen
+1452  51.00    6.00 Kaarst
+1453  65.41  -18.05 Akureyri
+1454  39.00  -29.00 Horta (Azorerna)
+1455  38.00  -26.00 Ponta Delgada (Azor)
+1456  30.00   -9.00 Agadir
+1457 -20.00   57.00 Mauritius
+1458 -51.60  -69.30 Rio Gallegos

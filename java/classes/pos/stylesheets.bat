@@ -1,0 +1,1 @@
+java -cp %javahome%\xsltc\lib\xsltc.jar com.sun.xslt.compiler.Parser

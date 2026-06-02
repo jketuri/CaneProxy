@@ -1,0 +1,15 @@
+
+# Servlets saved by W3Server at Wed Aug 18 01:54:04 GMT+03:00 1999
+
+public/fax FI.realitymodeler.servlet.Fax :disabled
+	NAMPNotifyMode="0"
+	coverPageDirectory="C:/COVERPAGES"
+	domain="mail.realitymodeler.fi"
+	mercuryDirectory="C:/MERCURY"
+	waitMins="1"
+
+public/weather FI.realitymodeler.servlet.Weather :disabled
+	areas="komprog_europol;kommuner.dat;worldprgeuropol;resorter.dat;golfprogeuropol;golforter.dat"
+	password="europ_Pa"
+	source="ftp://ftp.smhi.se/ftp/Europol"
+	username="Europol"

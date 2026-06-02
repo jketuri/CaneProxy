@@ -1,0 +1,19 @@
+
+Harjoitus-servletti toimii ainakin seuraavalla kokoonpanolla:
+
+Nokia Wap Toolkit 2.0
+
+web-palvelin: 'keppi', voidaan ladata seuraavasta osoitteesta:
+http://www.geocities.com/ywanderingj/
+servletti voidaan laittaa serveriin kopioimalla
+com\wapit-hakemisto \server\public\com\wapit -hakemistoksi,
+ja laittamalla \home-hakemistoon oheinen main.wml,
+josta se voidaan hakea URL:lla
+http://localhost/main.wml
+
+servletin pitäisit toimia myös muissa Servlet-API:n omaavissa ohjelmissa.
+ainoastaan main.wml:ssa olevaa URL:aa on silloin muutettava.
+servletti pitää koko bitmap-kuvan muistissa. se voidaan tietysti sijoittaa
+myös levymuistiin, jos muistia halutaan säästää, mutta tehtävä ei vaikuttanut
+käytännönläheiseltä muutenkaan, koska bitmap-kuva on rekonstruoitu
+formaattiin joka ei ole tarkoituksen mukainen.

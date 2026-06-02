@@ -1,0 +1,17 @@
+
+# robot forms
+
+http://www.altavista.com/cgi-bin/query
+q="\"*\""
+
+http://www.hotbot.com/
+SM=phrase
+MT=*
+DC=100
+DE=0
+
+http://www.infoseek.com/Titles
+qt="\"*\""
+
+http://www.webcrawler.com/cgi-bin/WebQuery
+searchText="\"*\""

@@ -1,0 +1,45 @@
+#!/bin/sh
+
+check()
+{
+	if test "$?" != "0"
+	then
+	exit 1
+	fi
+}
+rm -f $JAVAHOME/store.zip
+check
+cd $JAVAHOME/classes
+check
+if test ! -d $JAVAHOME/back
+then
+mkdir $JAVAHOME/back
+check
+fi
+cp -Rv * $JAVAHOME/back
+check
+zip -9r $JAVAHOME/store * -x "\*.class" -x "\*.bak" -x "\*~"
+check
+ls -l $JAVAHOME/store.zip
+check
+cp -v $JAVAHOME/store.zip $HOME
+check
+if test "$2" != ""
+then
+exit
+fi
+cp -v $HOME/store.zip $HOME/store
+check
+bzip2 $HOME/store
+check
+mv -v $HOME/store.bz2 $HOME/store
+check
+if test "$1" = ""
+then
+exit
+fi
+mount /mnt/floppy
+cp -v $JAVAHOME/store.zip /mnt/floppy
+ls -l /mnt/floppy
+umount /mnt/floppy
+ls -l /mnt/floppy

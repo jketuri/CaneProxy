@@ -1,0 +1,21 @@
+
+Release date 2000-5-2
+
+Installation of LiveMap
+
+You should have Java Runtime Environment 2, Java Hotspot Engine and Java
+3D for OpenGL or Java 3D for DirectX already installed. Use last one if
+you have graphics acceleration card. 
+
+You can install then by running following setup programs in order:
+
+jre1_2_2-001-win.exe
+hotspot1_0_1-win.exe
+java3d1_1_3-win-opengl-rt.exe or java3d1_1_3beta1-win-directx-rt.exe
+
+Then you can install LiveMap program in directory where this README file
+resides by running setup.bat.
+
+After that you can go to data directory, which you specified in setup
+program and run lm.bat-file. This invokes the LiveMap program. You can
+also read guide.html with HTML-browser.

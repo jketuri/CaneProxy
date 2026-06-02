@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<xml:container>
+<xml:useBean id="busi_card" class="FI.realitymodeler.ldapbean.LdapBean">
+<xml:setProperty name="busi_card" property="action" value="login"/>
+</xml:useBean>
+<xml:includeIf name="busi_card" property="state" value="searched">
+<xml:excludeIf name="busi_card" property="result" value="foundMany">
+++BUSICARD_MANAGER
+<xml:getProperty name="busi_card" property="attribute:a" placeholder="" pattern="&lt;Company name:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:b" placeholder="" pattern="&lt;Employee name:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:c" placeholder="" pattern="&lt;Title:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:d" placeholder="" pattern="&lt;Division:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:e" placeholder="" pattern="&lt;Address:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:f" placeholder="" pattern="&lt;Phone:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:g" placeholder="" pattern="&lt;Mobile:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:h" placeholder="" pattern="&lt;Faxes:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:i" placeholder="" pattern="&lt;Email:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:j" placeholder="" pattern="&lt;Homepage:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:k" placeholder="" pattern="&lt;Free text:{}" remove="&#x0d;"/>
+<xml:getProperty name="busi_card" property="attribute:l" placeholder="" pattern="&lt;Message:{}" remove="&#x0d;"/>
+<xml:excludeIf name="busi_card" property="activeDirectory" value="true">
+<xml:display value="&lt;Password:"/>
+</xml:excludeIf>
+<xml:getProperty name="busi_card" property="userParameter:u" placeholder="" pattern="&lt;u:{}"/>
+<xml:getProperty name="busi_card" property="userParameter:p" placeholder="" pattern="&lt;p:{}"/>
+<xml:display value="&lt;confirmOperation: Delete"/>
+<xml:includeIf name="busi_card" property="result" value="foundOne">
+<xml:display value=".&lt;"/>
+<xml:display value="&gt;&gt;*BUSICARD_DELETE"/>
+</xml:includeIf>
+<xml:display value="&gt;&lt;RSave/Delete"/>
+</xml:excludeIf>
+<xml:includeIf name="busi_card" property="result" value="foundMany">
+<xml:getProperty name="busi_card" property="userParameter:u" placeholder="" pattern="&lt;u:{}"/>
+<xml:getProperty name="busi_card" property="userParameter:p" placeholder="" pattern="&lt;p:{}"/>
+++BUSICARD_MANAGER
+<xml:display value="&lt;.b"/>
+<xml:loop name="busi_card" property="queryResult" propertyElement="r" charLimit="700">
+<xml:getProperty name="r" property="attribute:b" placeholder="" pattern="&lt;.{}" remove="&#x0d;"/>
+</xml:loop>
+<xml:display value=".&lt;"/>
+<xml:excludeIf name="busi_card" property="loopEnded" value="true">
+>>*BUSICARD_MANAGER <xml:getProperty name="busi_card" property="userParameter:z"/> <xml:getProperty name="busi_card" property="newSkipNumber"/> <xml:getProperty name="busi_card" property="userParameter:u" placeholder=""/> <xml:getProperty name="busi_card" property="userParameter:p" placeholder=""/>
+</xml:excludeIf>
+<xml:excludeIf name="busi_card" property="loopStarted" value="true">
+>>*BUSICARD_MANAGER <xml:getProperty name="busi_card" property="userParameter:z"/> <xml:getProperty name="busi_card" property="oldSkipNumber"/> <xml:getProperty name="busi_card" property="userParameter:u" placeholder=""/> <xml:getProperty name="busi_card" property="userParameter:p" placeholder=""/>
+</xml:excludeIf>
+<xml:display value="&gt;&lt;REdit/Browse"/>
+</xml:includeIf>
+</xml:includeIf>
+<xml:excludeIf name="busi_card" property="state" value="searched">
+<xml:includeIf name="busi_card" property="state" value="login">
+Could not log in
+</xml:includeIf>
+<xml:excludeIf name="busi_card" property="state" value="login">
+<xml:getProperty name="busi_card" property="userParameter:u" placeholder="" pattern="&lt;u:{}"/>
+<xml:display value="&lt;p:"/>
+<xml:display value="&lt;z:"/>
+<xml:includeIf name="busi_card" property="custom:useSelectionList" value="true">
+<xml:display value="&gt;.y"/>
+<xml:display value=".&gt;*Employee name"/>
+<xml:display value=".&gt;*Title"/>
+</xml:includeIf>
+<xml:display value="&gt;&lt;RSearch"/>
+</xml:excludeIf>
+</xml:excludeIf>
+</xml:container>

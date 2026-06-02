@@ -1,0 +1,157 @@
+
+VERSIO 2000-4-8
+
+Tässä on ttf-ohjelma, joka käyttää tomcat-ohjelmaa alustana. Tässä on
+myös uusi liityntäpalikka mysql-ohjelmaan. Tämä paketti on testattu
+Linux Redhat 6.1, jdk 1.2.2, sekä mysql-jollain, ja on todettu
+toimivaksi. Ellette te saa sitä toimimaan, syy on teissä tai
+koneessanne. Ongelmia testauksessa aiheutti käyttöoikeusasetukset
+sql-tunnukselle. Ne on tarkistettava toimiviksi. 
+
+Ensimmäisenä on tehtävä mysql-ohjelmalle tyhjä tietokanta niemllä 'ttf'.
+Kun mysql-demoni pyörii, tämä voidaan tehdä komennolla
+
+mysqladmin -u root -p password create ttf
+
+On tarkistettava että käyetettävällä tunnuksella on varmasti oikeus
+muuttaa ttf- tietokantaa. mysql-demoni voidaan ajaa ilman
+käyttöoikeustarkistuksia optiolla -Sg (tätä voidaan käyttää jos
+sql-porttiin ei pääse kukaan ulkopuolinen) tai tunnukselle on annettava
+käyttöoikeudet mysql-ohjelmalla komennolla
+
+use ttf
+grant all privileges on ttf.* to root@localhost.localdomain identified by 'root'
+flush privileges
+
+Asennusohjelma tarvitsee X-Windows-ympäristön, varsinainen ohjelma ei
+sitä tarvitse. 
+
+Paketti asennetaan seuraavalla tavalla (huomaa muutokset, erityisesti
+sr.bat->sws.bat)
+
+Loggaa root-tunnuksella sisään Unixiin. Jos X-Windows ei ole päällä,
+anna seuraava komento:
+
+startx
+
+Odota että X-Windows käynnistyy. Tämän jälkeen avaa komentokonsoli ja
+suorita alla kuvatut toiminnot. 
+
+Pura ttf.zip johonkin hakemistoon Linux-koneessa.
+
+unzip ttf.zip
+
+Mene purettuun hakemistoon 'ttf'.
+
+cd ttf
+
+Anna komento
+
+chmod +x setup
+
+Mitään muita java-ohjelmia ei saa olla päällä.  Aja setup-komento:
+
+./setup
+
+Ohjelma kysyy muutamaa parametria, jotka ovat alla:
+
+Platform: valitse ensimmäinen eli Tomcat web server 3.0.  Tätä ei
+tarvitse asentaa koneeseen, se tulee paketin mukana. Vanhempi alusta on
+Java Servlet Development Kit 2.0. 
+
+Sql driver classes: org.gjt.mm.mysqlDriver, tämä tulee paketin mukana.
+
+Sql user name: root, tähän käyttäjätunnus jolla on oikeus muuttaa
+mysql-tietokantaa 'ttf'.
+
+Sql user password: tähän käyttäjän salasana.
+
+Sql URL: jdbc:mysql://localhost:3306/ttf, tähän URL, jolla tietokantaan
+otetaan yhteys.  Koneen nimeä ja/tai porttia voi joutua muuttamaan.
+
+Jos haluatte testata ohjelmaa, asettakaa 'Program operation verbose'
+päälle.  Ohjelma on silloin syytä ajaa nohup-komennon alla, ja katsoa
+sitten tulosteita nohup.out-tiedostosta (nohup ./sws.bat).  Tämän
+jälkeen paina 'Install'. Ohjelma kysyy ensin jdk-päähakemiston paikkaa
+(oletuksena /usr/local/jdk). Ohjelma koettaa kopioida tarvittavat
+jar-tiedostot tämän alihakemistoon 'jre/lib/ext'.  Sitten ohjelma kysyy
+hakemistoa johon ttf-servletin parametrit voidaan tallentaa.  Esim.
+/usr/local/ttf.  Tähän on annettava paikka mihin ohjelma viimeksi
+asennettiin.  Jos asennus onnistuu parametrihakemistossa on sws.bat
+(aseta chmod +x).  Tämä sisältää ainoastaan yhden komennon, joka kutsuu
+org.apache.tomcat.shell.Startup-ohjelmaa, jonka pitäisi käynnistää web
+palvelin. Kun ohjelma käynnistetään tulee yksi varoitus, ettei se löydä
+tools.jar-tiedostoa, mutta tätä ei tarvita ohjelmassani.  Koneen
+käynnistys-skriptiin voi lisätä kutsun tähän sws.bat:iin tai lisätä sen
+sisältämän komennon sinne. Parametrihakemiston on aina oltava tämän
+bat:n käynnistyshakemisto. ssws.bat-komento lopettaa servlet runnerin
+pyörimisen, mutta tämän käyttö ei ole välttämöntä, servlet runnerin voi
+lopettaa myös kill-komennolla jos sitä ei juuri silloin käytetä. 
+
+Nyt pakettia pitäisi voida kutsua browserista seuraavasti:
+
+http://host:port/servlet/ttf/ttf.html
+
+esim. http://servo:8080/servlet/ttf/ttf.html
+
+ja seurata tämän sivun linkkejä.
+
+Voitte myös kokeilla toimiiko web palvelin ylipäänsä seuraavalla
+osoitteella:
+
+http://servo:8080/servlet/SnoopServlet
+
+Tässä vanhemman version ohjeet:
+
+En ole kokeillut tätä ollenkaan Linux-koneessa, joten ei ole varmaa
+toimiiko. NT-koneessa, jossa on JRE1.2 sekä vanha mysql-ohjelma, tämä
+toimii.  Asenna koneeseen ensin JDK tai JRE, ja mysql-tietokantaohjelma.
+Tee mysql-ohjelmalle tyhjä tietokanta nimellä 'ttf'. (Uudelleen)asenna
+tämä ohjelmapalikka setup:lla (aseta ensin chmod +x).  java-ohjelma
+on oltava käytettävissä. Tiedosto ei sisällä kuin yhden rivin, joka
+kutsuu ttf_install-java-ohjelmaa. Tämä ohjelma kysyy muutamaa
+parametria, jotka ovat alla:
+
+Platform: valitse ainoastaan Java Servlet Development Kit 2.0. Tätä ei
+tarvitse asentaa koneeseen, se tulee paketin mukana.
+
+Sql driver classes: org.gjt.mm.mysqlDriver, tämä tulee paketin mukana.
+
+Sql user name: root, tähän käyttäjätunnus jolla on oikeus muuttaa
+mysql-tietokantaa 'ttf'.
+
+Sql user password: tähän käyttäjän salasana.
+
+Sql URL: jdbc:mysql://localhost:3306/ttf, tähän URL, jolla tietokantaan
+otetaan yhteys.  Koneen nimeä ja/tai porttia voi joutua muuttamaan.
+
+Tämän jälkeen paina 'Install'. Ohjelma kysyy hakemistoa johon
+ttf-servletin parametrit voidaan tallentaa.  Esim. /usr/local/ttf.
+Ohjelman lopuksi yritetään kopoida jar-tiedostot lib/ext-hakemistosta
+jre:n vastaavaan hakemistoon. Jos tällaista ei edes ole olemassa, koeta
+kopioida jar-tiedostot paikkaan jossa ne on automaattisesti java:n
+käytettävissä, tai laittaa ne jonnekin, ja asettaa classpath-osoittamaan
+niihin.  Jos asennus onnistuu parametrihakemistossa on sr.bat (aseta
+chmod +x).  Tämä sisältää ainoastaan yhden komennon, joka kutsuu
+ServletRunner-ohjelmaa antamalla generoidut parametrit (ne muunnetaan
+ttf_servlet_init-tiedostosta).  Koneen käynnistys-skriptiin voi lisätä
+kutsun tähän sr.bat:iin tai lisätä sen sisältämän komennon sinne.
+sr.bat:iin voidaan lisätä tarvittaessa optioita:
+
+-p port (portti on oletuksena 8080).
+
+-b backlog
+
+-m max
+
+-t timeout
+
+Näet optiot kutsumalla ohjelmaa java sun.servlet.http.HttpServer.
+
+Nyt pakettia pitäisi voida kutsua browserista seuraavasti:
+
+http://host:port/servlet/ttf/ttf.html
+
+esim. http://servo:8080/servlet/ttf/ttf.html
+
+ja seurata tämän sivun linkkejä.

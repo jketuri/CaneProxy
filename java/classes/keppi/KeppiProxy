@@ -1,0 +1,69 @@
+#!/bin/bash
+#
+#   /etc/rc.d/init.d/KeppiProxy
+#
+#
+#
+#
+# chkconfig: 345 99 1
+# description: KeppiProxy
+# processname: keppi
+# pidfile: /var/run/KeppiProxy.pid
+
+# Source function library.
+. /etc/init.d/functions
+
+SERVICENAME=KeppiProxy
+PROGRAMDIR=`pwd`
+PROGRAM=keppi
+OPTIONSDIR=$HOME
+USER=$USER
+
+RETVAL=0
+
+start() {
+    echo "Starting $SERVICENAME: "
+    cd $PROGRAMDIR
+    daemon --user $USER $PROGRAMDIR/$PROGRAM service $OPTIONSDIR
+    RETVAL=$?
+    touch /var/lock/subsys/$SERVICENAME
+    return $RETVAL
+}   
+
+stop() {
+    echo "Shutting down $SERVICENAME: "
+    killproc -p $PROGRAMDIR/KeppiProxy.pid $SERVICENAME
+    RETVAL=$?
+    rm -f /var/lock/subsys/$SERVICENAME
+    return $RETVAL
+}
+
+case "$1" in
+    start)
+    start
+    ;;
+    stop)
+    stop
+    ;;
+    status)
+        status -p $PROGRAMDIR/KeppiProxy.pid $SERVICENAME
+    ;;
+    restart)
+        stop
+    start
+    ;;
+    reload)
+    ;;
+    condrestart)
+    [ -f /var/lock/subsys/$SERVICENAME ] && restart
+        ;;
+    probe)
+        return 0
+    ;;
+    *)
+    echo "Usage: $SERVICENAME {start|stop|status|reload|restart|condrestart|probe}"
+    exit 1
+    ;;
+esac
+
+exit $RETVAL

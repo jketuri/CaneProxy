@@ -1,0 +1,11 @@
+export JAVAHOME="/usr/local/java"
+export JAVA_HOME="/usr/java/j2sdk1.4.2_04"
+export JDKHOME=$JAVA_HOME
+export JREHOME=$JAVA_HOME
+export ANT_HOME=$JAVAHOME/apache-ant-1.6.0
+export OPENSSL=$JAVAHOME/openssl-0.9.7c
+export CLASSPATH=".:$JAVAHOME/classes:$JAVAHOME/jndi/lib/ldapbp.jar:$JAVAHOME/jms1.1/lib/javax.jms.jar:$JAVAHOME/java_xml_pack-summer-02_01/jaxp-1.2_01/xsltc.jar:$JAVAHOME/jaf-1.0.2/activation.jar:$JAVAHOME/javamail-1.3.1/mail.jar:$JAVAHOME/mm.mysql-2.0.14/mm.mysql-2.0.14-bin.jar:$JAVAHOME/commapi/comm.jar:%jdkhome%/jre/lib/ext/j3daudio.jar:%jdkhome%/jre/lib/ext/j3dcore.jar:%jdkhome%/jre/lib/ext/j3dutils.jar:%jdkhome%/jre/lib/ext/vecmath.jar:$JAVAHOME/jcsi_v1.0b1/jars/jcsi.jar:$JAVAHOME/xsltc/lib/xsltcrt.jar:%j2ee_home%/lib/j2ee.jar:$JAVAHOME/jakarta-tomcat-5.0.12/bin/commons-logging-api.jar:$JAVAHOME/jakarta-tomcat-5.0.12/common/lib/ant.jar:$JAVAHOME/jakarta-tomcat-5.0.12/common/lib/jsp-api.jar:$JAVAHOME/jakarta-tomcat-5.0.12/common/lib/servlet-api.jar:$JAVAHOME/jakarta-tomcat-5.0.12/common/lib/commons-el.jar:$JAVAHOME/jakarta-tomcat-5.0.12/common/lib/jasper-compiler.jar:$JAVAHOME/jakarta-tomcat-5.0.12/common/lib/jasper-runtime.jar:%jdkhome%/lib/tools.jar:$JAVAHOME/hsqldb/lib/hsqldb.jar:$JAVAHOME/jdbm/dist/jdbm-0.20.jar:$JAVAHOME/jyenc-0.5/jyenc-0.5.jar:$JAVAHOME/sasl/lib/sasl.jar"
+export PATH=$JAVA_HOME/bin:$ANT_HOME/bin:$PATH
+export WK="-d/usr/local/wake init.wk pic.wk seq.wk"
+alias j="$JDKHOME/bin/javac -deprecation"
+alias s="$JREHOME/bin/java -Djava.compiler=NONE FI.realitymodeler.server.W3Server -v"

@@ -1,0 +1,18 @@
+sun.jws.version.2
+sun.jws.altText=If you had a java-enabled browser, you would see an applet here.
+sun.jws.alignment=Top
+sun.jws.classname=MetadataMain.class
+sun.jws.jarLibraryDir=H:\jtu\jws20\ImportedComponents\jars
+sun.jws.height=98
+sun.jws.type=applet
+sun.jws.instance=Metadata
+sun.jws.width=133
+sun.jws.files=List
+MetadataRoot.java
+MetadataMain.java
+Metadata.java
+EndOfList
+sun.jws.altHTML=List
+  <hr>If your browser recognized the applet tag,
+   you would see an applet here.<hr>
+EndOfList

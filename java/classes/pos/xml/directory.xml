@@ -1,0 +1,101 @@
+<?xml version="1.0"?>
+<page>
+<xml:useBean id="ldap" class="FI.realitymodeler.ldapbean.LdapBean"/>
+<xml:includeIf name="ldap" property="state" value="searched">
+<xml:includeIf name="ldap" property="result" value="foundMany">
+<content name="a">
+	<headline>Directory list</headline>
+	<procedure name="directory" label="Display">
+		<record>
+			<fullname-list name="cn">
+				<label>Full name:</label>
+				<xml:loop name="ldap" property="queryResult" propertyElement="r" charLimit="1500">
+					<choice><xml:getProperty name="r" property="attribute:cn" placeholder=""/></choice>
+				</xml:loop>
+			</fullname-list>
+		</record>
+	</procedure>
+</content>
+</xml:includeIf>
+<xml:excludeIf name="ldap" property="result" value="foundMany">
+<content name="a">
+	<headline>Directory</headline>
+	<procedure name="directory" label="Perform">
+		<record>
+			<fullname name="cn">
+				<label>Full name:</label>
+				<value><xml:getProperty name="ldap" property="attribute:cn" placeholder="" remove="&#x0d;"/></value>
+			</fullname>
+			<organization name="o">
+				<label>Organization:</label>
+				<value><xml:getProperty name="ldap" property="attribute:o" placeholder="" remove="&#x0d;"/></value>
+			</organization>
+			<division name="ou">
+				<label>Division:</label>
+				<value><xml:getProperty name="ldap" property="attribute:ou" placeholder="" remove="&#x0d;"/></value>
+			</division>
+			<title name="te">
+				<label>Title:</label>
+				<value><xml:getProperty name="ldap" property="attribute:te" placeholder="" remove="&#x0d;"/></value>
+			</title>
+			<address name="se">
+				<label>Address:</label>
+				<value><xml:getProperty name="ldap" property="attribute:se" placeholder="" remove="&#x0d;"/></value>
+			</address>
+			<workphone name="tn">
+				<label>Work Phone:</label>
+				<value><xml:getProperty name="ldap" property="attribute:tn" placeholder="" remove="&#x0d;"/></value>
+			</workphone>
+			<homephone name="hp">
+				<label>Home Phone:</label>
+				<value><xml:getProperty name="ldap" property="attribute:hp" placeholder="" remove="&#x0d;"/></value>
+			</homephone>
+			<fax name="ft">
+				<label>Fax:</label>
+				<value><xml:getProperty name="ldap" property="attribute:ft" placeholder="" remove="&#x0d;"/></value>
+			</fax>
+			<mobile name="me">
+				<label>Mobile:</label>
+				<value><xml:getProperty name="ldap" property="attribute:me" placeholder="" remove="&#x0d;"/></value>
+			</mobile>
+			<email name="el">
+				<label>Email:</label>
+				<value><xml:getProperty name="ldap" property="attribute:el" placeholder="" remove="&#x0d;"/></value>
+			</email>
+			<url name="ph">
+				<label>URL:</label>
+				<value><xml:getProperty name="ldap" property="attribute:ph" placeholder="" remove="&#x0d;"/></value>
+			</url>
+			<description name="cmt">
+				<label>Description:</label>
+				<value><xml:getProperty name="ldap" property="attribute:cmt" placeholder="" remove="&#x0d;"/></value>
+			</description>
+			<action name="a">
+				<label>Action:</label>
+				<choice>Search</choice>
+				<choice>Call</choice>
+				<choice>Message</choice>
+				<choice>Meeting</choice>
+				<choice>Save</choice>
+				<choice>Remove</choice>
+				<value><xml:getProperty name="ldap" property="userParameter:a" placeholder="" remove="&#x0d;"/></value>
+			</action>
+		</record>
+	</procedure>
+</content>
+</xml:excludeIf>
+</xml:includeIf>
+<xml:excludeIf name="ldap" property="state" value="searched">
+<content name="a">
+	<headline>Search</headline>
+	<procedure name="directory" label="Search">
+		<record>
+			<keyword name="z">
+				<label>Keyword:</label>
+				<value><xml:getProperty name="ldap" property="userParameter:s" placeholder="" remove="&#x0d;"/></value>
+			</keyword>
+		</record>
+	</procedure>
+</content>
+</xml:excludeIf>
+</page>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<xml:container>
+<xml:useBean id="busi_card" class="FI.realitymodeler.ldapbean.LdapBean"/>
+<xml:includeIf name="busi_card" property="result" value="foundOne">
+Business Card
+<xml:getProperty name="busi_card" property="attribute:b" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+<xml:getProperty name="busi_card" property="attribute:a" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/> <xml:getProperty name="busi_card" property="attribute:d" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+<xml:getProperty name="busi_card" property="attribute:c" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+tel <xml:getProperty name="busi_card" property="attribute:f" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+tel (CELL) <xml:getProperty name="busi_card" property="attribute:g" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+fax <xml:getProperty name="busi_card" property="attribute:h" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+<xml:getProperty name="busi_card" property="attribute:i" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+<xml:getProperty name="busi_card" property="attribute:e" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+</xml:includeIf>
+<xml:includeIf name="busi_card" property="result" value="foundMany">
+<xml:loop name="busi_card" property="queryResult" propertyElement="r">
+<xml:getProperty name="r" property="attribute:b" placeholder="" remove="&#x0d;" search="&#x0a;" replace=" "/>
+</xml:loop>
+</xml:includeIf>
+<xml:includeIf name="busi_card" property="result" value="failed">
+Search failed
+</xml:includeIf>
+</xml:container>

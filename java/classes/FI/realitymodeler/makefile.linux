@@ -1,0 +1,60 @@
+
+# makefile for Linux
+
+ifdef M64
+BIN=$(JAVAHOME)/bin64
+MEM64=-m64
+else
+BIN=$(JAVAHOME)/bin
+MEM64=
+endif
+ifdef D
+ifdef M64
+OBJ=$(JAVAHOME)/debug64
+else
+OBJ=$(JAVAHOME)/debug
+endif
+DEBUG_C=-g
+else
+DEBUG=
+DEBUG_C=
+ifdef M64
+OBJ=$(JAVAHOME)/obj64
+else
+OBJ=$(JAVAHOME)/obj
+endif
+endif
+
+RMIC=$(JAVA_HOME)/bin/rmic
+JAVAC=$(JAVA_HOME)/bin/javac
+JAVAH=$(JAVA_HOME)/bin/javah
+CLL=g++ -D_REENTRANT -D_GNU_SOURCE -I$(JAVA_HOME)/include -I$(JAVA_HOME)/include/genunix -I$(JAVA_HOME)/include/linux -I$(OPENSSL)/include -O3 -c -fPIC $(MEM64) $(DEBUG_C) -o $@ $<
+
+all:								$(BIN)/libFI_realitymodeler.so $(BIN)/libFI_realitymodeler_ssl.so
+
+$(BIN)/libFI_realitymodeler.so:	    $(OBJ)/W3File.o $(OBJ)/MultiSocketImpl.o $(OBJ)/SocketSet.o
+	g++ $(MEM64) -o $@ -shared $^
+	ls -l $@
+
+$(BIN)/libFI_realitymodeler_ssl.so:	$(OBJ)/SecureSocketsLayer.o
+	g++ -L$(OPENSSL) -L$(OPENSSL64) $(MEM64) -o $@ -shared -lssl -lcrypto $^
+	ls -l $@
+
+$(OBJ)/W3File.o:					W3File.cpp W3File.java
+	$(JAVAH) -jni FI.realitymodeler.W3File
+	$(CLL)
+
+$(OBJ)/MultiSocketImpl.o:			MultiSocketImpl.cpp MultiSocketImpl.java
+	$(JAVAH) -jni FI.realitymodeler.MultiSocketImpl
+	$(CLL)
+
+$(OBJ)/SocketSet.o:					SocketSet.cpp SocketSet.java
+	$(JAVAH) -jni FI.realitymodeler.SocketSet
+	$(CLL)
+
+$(OBJ)/SecureSocketsLayer.o:		SecureSocketsLayer.cpp SecureSocketsLayer.java
+	$(JAVAH) -jni FI.realitymodeler.SecureSocketsLayer
+	$(CLL)
+
+$(OBJ)/%.o : %.cpp
+	$(CLL)

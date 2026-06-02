@@ -1,0 +1,2 @@
+#!/bin/sh
+java -cp .:KeppiProxy/bin/FI_realitymodeler_common.jar keppi_setup $@

@@ -1,0 +1,30 @@
+; dlltool --base-file C:\WINNT\TEMP/cca00604.base --output-exp FI_realitymodeler_servlet.exp -v --dllname FI_realitymodeler_servlet.dll --add-stdcall-alias --output-def servlet.def --exclude-symbol=DllMainCRTStartup@12 --def C:\WINNT\TEMP/cca00604.def
+EXPORTS
+	Java_FI_realitymodeler_servlet_WordController_print0 = Java_FI_realitymodeler_servlet_WordController_print0@12 @ 1 ; 
+	Java_FI_realitymodeler_servlet_WordController_close0@12 @ 2 ; 
+	Java_FI_realitymodeler_servlet_WordController_construct = Java_FI_realitymodeler_servlet_WordController_construct@8 @ 3 ; 
+	Java_FI_realitymodeler_servlet_WordController_construct@8 @ 4 ; 
+	Java_FI_realitymodeler_servlet_WordController_hide0 = Java_FI_realitymodeler_servlet_WordController_hide0@12 @ 5 ; 
+	Java_FI_realitymodeler_servlet_WordController_hide0@12 @ 6 ; 
+	Java_FI_realitymodeler_servlet_WordController_initialize = Java_FI_realitymodeler_servlet_WordController_initialize@8 @ 7 ; 
+	Java_FI_realitymodeler_servlet_WordController_initialize@8 @ 8 ; 
+	Java_FI_realitymodeler_servlet_WordController_initiate0 = Java_FI_realitymodeler_servlet_WordController_initiate0@20 @ 9 ; 
+	Java_FI_realitymodeler_servlet_WordController_initiate0@20 @ 10 ; 
+	Java_FI_realitymodeler_servlet_WordController_open0 = Java_FI_realitymodeler_servlet_WordController_open0@16 @ 11 ; 
+	Java_FI_realitymodeler_servlet_WordController_open0@16 @ 12 ; 
+	Java_FI_realitymodeler_servlet_WordController_poke0 = Java_FI_realitymodeler_servlet_WordController_poke0@24 @ 13 ; 
+	Java_FI_realitymodeler_servlet_WordController_poke0@24 @ 14 ; 
+	Java_FI_realitymodeler_servlet_WordController_close0 = Java_FI_realitymodeler_servlet_WordController_close0@12 @ 15 ; 
+	Java_FI_realitymodeler_servlet_WordController_print0@12 @ 16 ; 
+	Java_FI_realitymodeler_servlet_WordController_printSetup0 = Java_FI_realitymodeler_servlet_WordController_printSetup0@16 @ 17 ; 
+	Java_FI_realitymodeler_servlet_WordController_printSetup0@16 @ 18 ; 
+	Java_FI_realitymodeler_servlet_WordController_quit0 = Java_FI_realitymodeler_servlet_WordController_quit0@12 @ 19 ; 
+	Java_FI_realitymodeler_servlet_WordController_quit0@12 @ 20 ; 
+	Java_FI_realitymodeler_servlet_WordController_replace0 = Java_FI_realitymodeler_servlet_WordController_replace0@20 @ 21 ; 
+	Java_FI_realitymodeler_servlet_WordController_replace0@20 @ 22 ; 
+	Java_FI_realitymodeler_servlet_WordController_save0 = Java_FI_realitymodeler_servlet_WordController_save0@12 @ 23 ; 
+	Java_FI_realitymodeler_servlet_WordController_save0@12 @ 24 ; 
+	Java_FI_realitymodeler_servlet_WordController_show0 = Java_FI_realitymodeler_servlet_WordController_show0@12 @ 25 ; 
+	Java_FI_realitymodeler_servlet_WordController_show0@12 @ 26 ; 
+	Java_FI_realitymodeler_servlet_WordController_terminate0 = Java_FI_realitymodeler_servlet_WordController_terminate0@16 @ 27 ; 
+	Java_FI_realitymodeler_servlet_WordController_terminate0@16 @ 28 ; 

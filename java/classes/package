@@ -1,0 +1,203 @@
+if a%OS%==aWindows_NT goto label1
+deltree /y "%javahome%\keppi"
+goto skip1
+:label1
+rd /s /q "%javahome%\keppi"
+:skip1
+md "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+md "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+md "%javahome%\keppi\lib"
+@if not "%errorlevel%" == "0" goto end
+md "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+md "%javahome%\keppi\classes"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\*.class" "%javahome%\keppi\classes\FI\realitymodeler\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\file\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\file\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\ftp\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\ftp\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\gopher\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\gopher\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\http\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\http\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\https\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\https\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\imap4\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\imap4\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\imap4s\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\imap4s\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\ldap\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\ldap\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\mailto\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\mailto\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\msg\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\msg\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\news\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\news\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\nntp\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\nntp\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\pop3\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\pop3\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\smailto\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\smailto\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\sms\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\sms\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\smtp\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\smtp\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\protocol\wais\*.class" "%javahome%\keppi\classes\FI\realitymodeler\protocol\wais\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\resources\*.*" "%javahome%\keppi\classes\FI\realitymodeler\resources\"
+@if not "%errorlevel%" == "0" goto end
+cd "%javahome%\keppi\classes"
+@if not "%errorlevel%" == "0" goto end
+"%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler.jar" "FI\realitymodeler"
+@if not "%errorlevel%" == "0" goto end
+xcopy /s /y "%javahome%\classes\FI\*.class" "%javahome%\keppi\classes\FI\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\server\resources\*.*" "%javahome%\keppi\classes\FI\realitymodeler\server\resources\"
+@if not "%errorlevel%" == "0" goto end
+xcopy "%javahome%\classes\FI\realitymodeler\cellular\resources\*.*" "%javahome%\keppi\classes\FI\realitymodeler\cellular\resources\"
+@if not "%errorlevel%" == "0" goto end
+rem xcopy "%javahome%\classes\FI\realitymodeler\servlet\resources\*.*" "%javahome%\keppi\classes\FI\realitymodeler\servlet\resources\"
+rem "%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_asn1.jar" "FI\realitymodeler\asn1"
+rem "%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_beans.jar" "FI\realitymodeler\beans"
+"%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_cellular.jar" "FI\realitymodeler\cellular"
+@if not "%errorlevel%" == "0" goto end
+"%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_common.jar" "FI\realitymodeler\common"
+@if not "%errorlevel%" == "0" goto end
+rem "%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_image.jar" "FI\realitymodeler\image"
+rem "%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_ldapbean.jar" "FI\realitymodeler\ldapbean"
+"%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_p2p.jar" "FI\realitymodeler\p2p"
+@if not "%errorlevel%" == "0" goto end
+"%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_sasl.jar" "FI\realitymodeler\sasl"
+@if not "%errorlevel%" == "0" goto end
+"%jdkhome%\bin\jar" cmvf "%javahome%\classes\FI\realitymodeler\server\manifest" "%javahome%\keppi\lib\ext\FI_realitymodeler_server.jar" "FI\realitymodeler\server"
+rem "%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_servlet.jar" "FI\realitymodeler\servlet"
+"%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_sql.jar" "FI\realitymodeler\sql"
+@if not "%errorlevel%" == "0" goto end
+rem "%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_sqlbean.jar" "FI\realitymodeler\sqlbean"
+rem "%jdkhome%\bin\jar" cvf "%javahome%\keppi\lib\ext\FI_realitymodeler_xml.jar" "FI\realitymodeler\xml"
+cd "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+if a%OS%==aWindows_NT goto label2
+deltree /y "%javahome%\keppi\classes"
+@if not "%errorlevel%" == "0" goto end
+goto skip2
+:label2
+rd /s /q "%javahome%\keppi\classes"
+@if not "%errorlevel%" == "0" goto end
+:skip2
+copy "%javahome%\commapi\win32com.dll" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\commapi\javax.comm.properties" "%javahome%\keppi\lib"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\commapi\comm.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\sasl\lib\sasl.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\jndi\lib\ldapbp.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\jdbm-1.0\lib\jdbm-1.0.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%TOMCAT_HOME%\bin\commons-logging-api.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%TOMCAT_HOME%\common\lib\commons-el.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%TOMCAT_HOME%\common\lib\jsp-api.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%TOMCAT_HOME%\common\lib\servlet-api.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%TOMCAT_HOME%\common\lib\jasper-compiler.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%TOMCAT_HOME%\common\lib\jasper-runtime.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%TOMCAT_HOME%\server\lib\catalina-ant.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%ANT_HOME%\lib\ant.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%ANT_HOME%\lib\ant-launcher.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\jaf-1.1\activation.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\javamail-1.4\lib\mailapi.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\javamail-1.4\lib\imap.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\javamail-1.4\lib\pop3.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\javamail-1.4\lib\smtp.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\jms1.1\lib\jms.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+@rem copy "%javahome%\jyenc-0.5\jyenc-0.5.jar" "%javahome%\keppi\lib\ext"
+@rem @if not "%errorlevel%" == "0" goto end
+copy "%javahome%\crimson-1.1.3\crimson.jar" "%javahome%\keppi\lib\ext"
+@if not "%errorlevel%" == "0" goto end
+copy "%OPENSSL%\libeay32.dll" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+copy "%OPENSSL%\libssl32.dll" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+copy "%jdkhome%\jre\bin\W3Service.exe" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+copy "%jdkhome%\jre\bin\FI_realitymodeler_native.dll" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+copy "%jdkhome%\jre\bin\FI_realitymodeler_own.dll" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+rem copy "%jdkhome%\jre\bin\FI_realitymodeler_servlet.dll" "%javahome%\keppi\bin"
+copy "%jdkhome%\jre\bin\FI_realitymodeler_ssl.dll" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\jikes\src\jikes.exe" "%javahome%\keppi\bin"
+@if not "%errorlevel%" == "0" goto end
+copy "%jdkhome%\jre\bin\keppi_setup.exe" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+md %javahome%\keppi\server
+@if not "%errorlevel%" == "0" goto end
+md %javahome%\keppi\server\webapps
+@if not "%errorlevel%" == "0" goto end
+md %javahome%\keppi\server\webapps\default
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\common\mime_types" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\realms" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\servlets" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\server.properties" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\system.properties" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\robots" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\robot_forms" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\robot_parts" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\robots.txt" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\FI\realitymodeler\server\virtual_paths" "%javahome%\keppi\server"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\keppi\setup.bat" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\keppi\*.class" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\keppi\README.txt" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\keppi\keppi.html" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\keppi\LICENSE-Apache" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\keppi\LICENSE-OpenSSL" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+copy "%javahome%\classes\keppi\license-jikes.html" "%javahome%\keppi"
+@if not "%errorlevel%" == "0" goto end
+cd "%javahome%"
+del \keppi1_2.zip
+zip -r \keppi1_2 keppi -x keppi\bin\*
+del \keppi2_2.zip
+zip -r \keppi2_2 keppi -i keppi\bin\*
+dir \*.zip
+:end

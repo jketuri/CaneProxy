@@ -1,0 +1,160 @@
+<?xml version="1.0"?>
+<page>
+<xml:useBean id="cal" class="FI.realitymodeler.calbean.CalBean"/>
+<content name="a">
+	<headline>Event</headline>
+	<procedure name="event" label="Perform">
+		<record>
+			<summary name="sj">
+				<label>Summary:</label>
+				<value><xml:getProperty name="cal" property="sj" placeholder="" remove="&#x0d;"/></value>
+			</summary>
+			<location name="lc">
+				<label>Location:</label>
+				<value><xml:getProperty name="cal" property="lc" placeholder="" remove="&#x0d;"/></value>
+			</location>
+			<start_limit name="da">
+				<label>Start limit:</label>
+				<value><xml:getProperty name="cal" property="da" placeholder="" remove="&#x0d;"/></value>
+			</start_limit>
+			<end_limit name="dd">
+				<label>End limit:</label>
+				<value><xml:getProperty name="cal" property="dd" placeholder="" remove="&#x0d;"/></value>
+			</end_limit>
+			<duration name="dn">
+				<label>Duration:</label>
+				<value><xml:getProperty name="cal" property="dn" placeholder="" remove="&#x0d;"/></value>
+			</duration>
+			<attendees name="ad">
+				<label>Attendees:</label>
+				<value><xml:getProperty name="cal" property="ad" placeholder="" remove="&#x0d;"/></value>
+			</attendees>
+			<categories name="cg">
+				<label>Categories:</label>
+				<value><xml:getProperty name="cal" property="cg" placeholder="" remove="&#x0d;"/></value>
+			</categories>
+			<priority name="py">
+				<label>Priority:</label>
+				<choice>0</choice>
+				<choice>1</choice>
+				<choice>2</choice>
+				<choice>3</choice>
+				<choice>4</choice>
+				<choice>5</choice>
+				<choice>6</choice>
+				<choice>7</choice>
+				<choice>8</choice>
+				<choice>9</choice>
+				<value><xml:getProperty name="cal" property="py" placeholder="" remove="&#x0d;"/></value>
+			</priority>
+			<resources name="rs">
+				<label>Resources:</label>
+				<value><xml:getProperty name="cal" property="rs" placeholder="" remove="&#x0d;"/></value>
+			</resources>
+			<status name="ms">
+				<label>Status:</label>
+				<choice>Cancelled</choice>
+				<choice>Confirmed</choice>
+				<choice>Tentative</choice>
+				<value><xml:getProperty name="cal" property="ms" placeholder="" remove="&#x0d;"/></value>
+			</status>
+			<time_transparency name="tp">
+				<label>Time Transparency:</label>
+				<choice>Opaque</choice>
+				<choice>Transparent</choice>
+				<value><xml:getProperty name="cal" property="tp" placeholder="" remove="&#x0d;"/></value>
+			</time_transparency>
+			<alarm name="am">
+				<label>Alarm</label>
+				<choice> </choice>
+				<choice>Audio</choice>
+				<choice>Display</choice>
+				<choice>Email</choice>
+				<choice>Procedure</choice>
+				<value><xml:getProperty name="cal" property="am" placeholder="" remove="&#x0d;"/></value>
+			</alarm>
+			<repeat name="rpt">
+				<label>Repeat:</label>
+				<value><xml:getProperty name="cal" property="rpt" placeholder="" remove="&#x0d;"/></value>
+			</repeat>
+			<duration name="drn">
+				<label>Duration:</label>
+				<value><xml:getProperty name="cal" property="drn" placeholder="" remove="&#x0d;"/></value>
+			</duration>
+			<recurrence name="rce">
+				<label>Recurrence:</label>
+				<choice>Secondly</choice>
+				<choice>Minutely</choice>
+				<choice>Hourly</choice>
+				<choice>Daily</choice>
+				<choice>Weekly</choice>
+				<choice>Yearly</choice>
+				<value><xml:getProperty name="cal" property="rce" placeholder="" remove="&#x0d;"/></value>
+			</recurrence>
+			<count name="cnt">
+				<label>Count:</label>
+				<value><xml:getProperty name="cal" property="cnt" placeholder="" remove="&#x0d;"/></value>
+			</count>
+			<until name="ul">
+				<label>Until:</label>
+				<value><xml:getProperty name="cal" property="ul" placeholder="" remove="&#x0d;"/></value>
+			</until>
+			<interval name="il">
+				<label>Interval:</label>
+				<value><xml:getProperty name="cal" property="il" placeholder="" remove="&#x0d;"/></value>
+			</interval>
+			<by_second name="bsc">
+				<label>By Second:</label>
+				<value><xml:getProperty name="cal" property="bsc" placeholder="" remove="&#x0d;"/></value>
+			</by_second>
+			<by_minute name="bm">
+				<label>By Minute:</label>
+				<value><xml:getProperty name="cal" property="bm" placeholder="" remove="&#x0d;"/></value>
+			</by_minute>
+			<by_hour name="bh">
+				<label>By Hour:</label>
+				<value><xml:getProperty name="cal" property="bh" placeholder="" remove="&#x0d;"/></value>
+			</by_hour>
+			<by_day name="bd">
+				<label>By Day:</label>
+				<value><xml:getProperty name="cal" property="bd" placeholder="" remove="&#x0d;"/></value>
+			</by_day>
+			<by_month_day name="bmd">
+				<label>By Month Day:</label>
+				<value><xml:getProperty name="cal" property="bmd" placeholder="" remove="&#x0d;"/></value>
+			</by_month_day>
+			<by_year_day name="byd">
+				<label>By Year Day:</label>
+				<value><xml:getProperty name="cal" property="byd" placeholder="" remove="&#x0d;"/></value>
+			</by_year_day>
+			<by_week_number name="bwn">
+				<label>By Week Number:</label>
+				<value><xml:getProperty name="cal" property="bwn" placeholder="" remove="&#x0d;"/></value>
+			</by_week_number>
+			<by_month name="bm">
+				<label>By Month:</label>
+				<value><xml:getProperty name="cal" property="bm" placeholder="" remove="&#x0d;"/></value>
+			</by_month>
+			<description name="cmt">
+				<label>Description:</label>
+				<value><xml:getProperty name="cal" property="cmt" placeholder="" remove="&#x0d;"/></value>
+			</description>
+			<classification name="cf">
+				<label>Classification:</label>
+				<choice>Public</choice>
+				<choice>Private</choice>
+				<choice>Confidential</choice>
+				<value><xml:getProperty name="cal" property="cf" placeholder="" remove="&#x0d;"/></value>
+			</classification>
+			<action name="a">
+				<label>Action:</label>
+				<choice>Search</choice>
+				<choice>Send</choice>
+				<choice>Save</choice>
+				<choice>Remove</choice>
+				<value><xml:getProperty name="cal" property="a" placeholder="" remove="&#x0d;"/></value>
+			</action>
+		</record>
+	</procedure>
+</content>
+</page>

@@ -1,0 +1,18 @@
+!select * from maps;
+create table maps
+	(filepath char(255),
+	coordinate_x1 double,
+	coordinate_y1 double,
+	coordinate_x2 double,
+	coordinate_y2 double,
+	x_scale double,
+	y_scale double);
+create unique index filepath on maps (filepath);
+create index coordinate_x1 on maps (coordinate_x1);
+create index coordinate_y1 on maps (coordinate_y1);
+create index coordinate_x2 on maps (coordinate_x2);
+create index coordinate_y2 on maps (coordinate_y2);
+#!select * from way_points;
+#create table way_points
+#!select * from routes
+#create table routes

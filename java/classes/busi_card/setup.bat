@@ -1,0 +1,1 @@
+java -cp .;lib\ext\FI_realitymodeler_common.jar bc_install

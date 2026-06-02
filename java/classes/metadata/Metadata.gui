@@ -1,0 +1,873 @@
+GUI DESCRIPTION VERSION 7.0
+Encoding=8859_1
+Root root1 {
+  java.awt.Dimension appletSize width=133;height=98
+  java.lang.String groupType Panel
+  java.lang.String generateClass Metadata
+  child list {
+    GBPanelShadow MetadataPanel {
+      [I rowHeights 14
+      GBC GBConstraints x=0;y=0;fill=both
+      [I columnWidths 14
+      [D rowWeights 0.0
+      java.awt.Dimension layoutSize width=415;height=365
+      [D columnWeights 0.0
+      java.awt.Point layoutLocation x=-32000;y=-32000
+      child list {
+        java.awt.ButtonShadow MetadataButton {
+          GBC GBConstraints x=0;y=0
+          java.lang.String text Metadata
+        }
+      }
+    }
+    java.awt.FrameShadow MetadataFrame {
+      java.lang.String title "Service Definition"
+      java.awt.Dimension layoutSize width=952;height=825
+      java.awt.Point layoutLocation x=-32000;y=-32000
+      child list {
+        GBPanelShadow gbpanel2 {
+          [I rowHeights 14,14,14
+          GBC GBConstraints x=0;y=0;fill=both
+          [I columnWidths 14
+          [D rowWeights 0.0,1.0,0.0
+          [D columnWeights 1.0
+          child list {
+            java.awt.LabelShadow ServicePackageDescriptionLabel {
+              GBC GBConstraints x=0;y=0
+              java.lang.String text "Service Package Description"
+              java.awt.Font font name=Dialog;style=bold;size=16
+            }
+            TabbedFolderShadow MetadataTabbedFolder {
+              GBC GBConstraints x=0;y=1;fill=both
+              [Lsunsoft.jws.visual.rt.type.Op; operations {
+              }
+              child list {
+                GBPanelShadow ServiceDescriptionCard {
+                  [I rowHeights 14,14,14
+                  [I columnWidths 14
+                  java.lang.String layoutName "Service Description"
+                  [D rowWeights 0.0,0.0,1.0
+                  [D columnWeights 1.0
+                  child list {
+                    FI.ncscst.jws.OwnRadioButtonPanelShadow ServiceDescription {
+                      [I rowHeights 14,14,14,14,14,14,14,14,14,14
+                      GBC GBConstraints x=0;y=0;fill=both
+                      [I columnWidths 14,14,14,14,14
+                      sunsoft.jws.visual.rt.type.AnchorEnum anchor north
+                      [D rowWeights 0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+                      [D columnWeights 0.0,1.0,1.0,0.0,1.0
+                      child list {
+                        LabelBarShadow AuthorLabel {
+                          GBC GBConstraints x=0;y=0;width=5;fill=horizontal
+                          java.lang.String text Author
+                        }
+                        java.awt.LabelShadow ContentProviderLabel {
+                          GBC GBConstraints x=0;y=1
+                          java.lang.String text "Content Provider:"
+                        }
+                        java.awt.LabelShadow CreationDateLabel {
+                          GBC GBConstraints x=2;y=1
+                          java.lang.String text "Creation date:"
+                        }
+                        java.awt.TextFieldShadow CreationDate {
+                          GBC GBConstraints x=3;y=1;fill=horizontal
+                        }
+                        LabelBarShadow ServiceDescriptionLabel {
+                          GBC GBConstraints x=0;y=2;width=5;fill=horizontal
+                          java.lang.String text "Service description"
+                        }
+                        java.awt.LabelShadow ServiceNameLabel {
+                          GBC GBConstraints x=2;y=3
+                          java.lang.String text "Service name:"
+                        }
+                        java.awt.TextFieldShadow ServiceName {
+                          GBC GBConstraints x=3;y=3;width=2;fill=horizontal
+                        }
+                        java.awt.LabelShadow CategoryLabel {
+                          GBC GBConstraints x=0;y=3
+                          java.lang.String text Category:
+                        }
+                        java.awt.LabelShadow DescriptionLabel {
+                          GBC GBConstraints x=0;y=4
+                          java.lang.String text Description:
+                        }
+                        java.awt.LabelShadow KeywordsLabel {
+                          GBC GBConstraints x=0;y=6
+                          java.lang.String text Keywords:
+                        }
+                        java.awt.TextFieldShadow Keywords {
+                          GBC GBConstraints x=1;y=6;width=4;fill=horizontal
+                        }
+                        java.awt.LabelShadow ContentLanguageLabel {
+                          GBC GBConstraints x=0;y=7
+                          java.lang.String text "Content language:"
+                        }
+                        GBPanelShadow ContentLanguage {
+                          [I rowHeights 14
+                          GBC GBConstraints x=1;y=7;width=3;fill=both
+                          [I columnWidths 14,14,14
+                          [D rowWeights 0.0
+                          [D columnWeights 0.0,0.0,0.0
+                          child list {
+                            java.awt.CheckboxShadow English {
+                              GBC GBConstraints x=0;y=0
+                              java.lang.String text English
+                              java.lang.Boolean state true
+                            }
+                            java.awt.CheckboxShadow Germany {
+                              GBC GBConstraints x=1;y=0
+                              java.lang.String text Germany
+                            }
+                            java.awt.CheckboxShadow Italian {
+                              GBC GBConstraints x=2;y=0
+                              java.lang.String text Italian
+                            }
+                          }
+                        }
+                        LabelBarShadow UsageLabel {
+                          GBC GBConstraints x=0;y=8;width=5;fill=horizontal
+                          java.lang.String text Usage
+                        }
+                        java.awt.LabelShadow ContentUsage {
+                          GBC GBConstraints x=0;y=9
+                          java.lang.String text "Content usage:"
+                        }
+                        java.awt.CheckboxShadow Free {
+                          GBC GBConstraints x=1;y=9
+                          java.lang.String text Free
+                          java.lang.Boolean state true
+                        }
+                        java.awt.CheckboxShadow Restricted {
+                          GBC GBConstraints x=2;y=9
+                          java.lang.String text Restricted
+                        }
+                        java.awt.LabelShadow CopyrightsOwnerLabel {
+                          GBC GBConstraints x=3;y=9
+                          java.lang.String text "Copyrights owner:"
+                        }
+                        java.awt.TextFieldShadow CopyrightsOwner {
+                          GBC GBConstraints x=4;y=9;fill=horizontal
+                        }
+                        java.awt.ChoiceShadow ContentProvider {
+                          [Ljava.lang.String; items Bertelsmann,Datanord,Reuters
+                          GBC GBConstraints x=1;y=1
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                          java.lang.String selectedItem Bertelsmann
+                        }
+                        java.awt.ChoiceShadow Category {
+                          [Ljava.lang.String; items "news,city info,travel,finance,knowledge,entertainment,communication"
+                          GBC GBConstraints x=1;y=3
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                          java.lang.String selectedItem news
+                        }
+                        java.awt.TextAreaShadow Description {
+                          GBC GBConstraints x=0;y=5;width=5;fill=both
+                          java.lang.Integer numRows 3
+                        }
+                      }
+                    }
+                    FI.ncscst.jws.OwnRadioButtonPanelShadow ReleaseDates {
+                      [I rowHeights 14,14,14
+                      GBC GBConstraints x=0;y=1;fill=both
+                      [I columnWidths 14,14,14,14,14,14
+                      [D rowWeights 0.0,0.0,0.0
+                      [D columnWeights 0.0,1.0,0.0,1.0,0.0,1.0
+                      child list {
+                        LabelBarShadow ReleaseDatesLabel {
+                          GBC GBConstraints x=0;y=0;width=6;fill=horizontal
+                          java.lang.String text "Release dates"
+                        }
+                        java.awt.LabelShadow ReleasePreviewDateLabel {
+                          GBC GBConstraints x=0;y=1
+                          java.lang.String text "Preview date:"
+                        }
+                        java.awt.TextFieldShadow ReleasePreviewDate {
+                          GBC GBConstraints x=1;y=1;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow ReleaseDistributionDate {
+                          GBC GBConstraints x=3;y=1;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow ReleaseExpireDate {
+                          GBC GBConstraints x=5;y=1;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow ReleasePreviewTime {
+                          GBC GBConstraints x=1;y=2;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow ReleaseDistributionTime {
+                          GBC GBConstraints x=3;y=2;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow ReleaseExpireTime {
+                          GBC GBConstraints x=5;y=2;fill=horizontal
+                        }
+                        java.awt.LabelShadow ReleasePreviewTimeLabel {
+                          GBC GBConstraints x=0;y=2
+                          java.lang.String text "Preview time:"
+                        }
+                        java.awt.LabelShadow ReleaseDistributionDateLabel {
+                          GBC GBConstraints x=2;y=1
+                          java.lang.String text "Distribution date:"
+                        }
+                        java.awt.LabelShadow ReleaseDistributionTimeLabel {
+                          GBC GBConstraints x=2;y=2
+                          java.lang.String text "Distribution time:"
+                        }
+                        java.awt.LabelShadow ReleaseExpireDateLabel {
+                          GBC GBConstraints x=4;y=1
+                          java.lang.String text "Expire date:"
+                        }
+                        java.awt.LabelShadow ReleaseExpireTimeLabel {
+                          GBC GBConstraints x=4;y=2
+                          java.lang.String text "Expire time:"
+                        }
+                      }
+                    }
+                  }
+                }
+                GBPanelShadow ItemDescriptionCard {
+                  [I rowHeights 14,14
+                  [I columnWidths 14
+                  java.lang.String layoutName "Item Description"
+                  java.lang.Boolean visible false
+                  [D rowWeights 0.0,1.0
+                  [D columnWeights 1.0
+                  child list {
+                    FI.ncscst.jws.OwnRadioButtonPanelShadow ItemDescription {
+                      [I rowHeights 14,14
+                      GBC GBConstraints x=0;y=0;fill=both
+                      [I columnWidths 14,14
+                      [D rowWeights 0.0,0.0
+                      [D columnWeights 1.0,1.0
+                      child list {
+                        FI.ncscst.jws.OwnRadioButtonPanelShadow ItemFields {
+                          [I rowHeights 14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14
+                          GBC GBConstraints x=0;y=1;fill=both
+                          [I columnWidths 14,14
+                          [D rowWeights 0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+                          [D columnWeights 0.0,1.0
+                          child list {
+                            java.awt.LabelShadow ItemFilenameLabel {
+                              GBC GBConstraints x=0;y=1
+                              java.lang.String text "Item filename:"
+                            }
+                            java.awt.LabelShadow MediaTypeLabel {
+                              GBC GBConstraints x=0;y=2
+                              java.lang.String text "Media type:"
+                            }
+                            java.awt.LabelShadow SellingPriceLabel {
+                              GBC GBConstraints x=0;y=12
+                              java.lang.String text "Selling price:"
+                            }
+                            java.awt.LabelShadow PurchasePriceLabel {
+                              GBC GBConstraints x=0;y=13
+                              java.lang.String text "Purchase price:"
+                            }
+                            java.awt.LabelShadow VATClassLabel {
+                              GBC GBConstraints x=0;y=14
+                              java.lang.String text "VAT class:"
+                            }
+                            java.awt.LabelShadow VATAmountLabel {
+                              GBC GBConstraints x=0;y=15
+                              java.lang.String text "VAT amount:"
+                            }
+                            java.awt.LabelShadow PreviewDateLabel {
+                              GBC GBConstraints x=0;y=4
+                              java.lang.String text "Preview date:"
+                            }
+                            java.awt.LabelShadow ExpireDateLabel {
+                              GBC GBConstraints x=0;y=8
+                              java.lang.String text "Expire date:"
+                            }
+                            java.awt.LabelShadow ItemUsageLabel {
+                              GBC GBConstraints x=0;y=10
+                              java.lang.String text "Item usage:"
+                            }
+                            java.awt.LabelShadow PageLayoutLabel {
+                              GBC GBConstraints x=0;y=16
+                              java.lang.String text "Page layout #:"
+                            }
+                            java.awt.LabelShadow DistributionDateLabel {
+                              GBC GBConstraints x=0;y=6
+                              java.lang.String text "Distribution date:"
+                            }
+                            java.awt.LabelShadow CopyrightLabel {
+                              GBC GBConstraints x=0;y=11
+                              java.lang.String text Copyright:
+                            }
+                            java.awt.LabelShadow PageIDLabel {
+                              GBC GBConstraints x=0;y=17
+                              java.lang.String text "Page ID #:"
+                            }
+                            java.awt.TextFieldShadow ItemFilename {
+                              GBC GBConstraints x=1;y=1;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow SellingPrice {
+                              GBC GBConstraints x=1;y=12;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow PurchasePrice {
+                              GBC GBConstraints x=1;y=13;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow VATClass {
+                              GBC GBConstraints x=1;y=14;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow VATAmount {
+                              GBC GBConstraints x=1;y=15;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow PreviewDate {
+                              GBC GBConstraints x=1;y=4;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow DistributionDate {
+                              GBC GBConstraints x=1;y=6;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow ExpireDate {
+                              GBC GBConstraints x=1;y=8;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow Copyright {
+                              GBC GBConstraints x=1;y=11;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow PageID {
+                              GBC GBConstraints x=1;y=17;fill=horizontal
+                            }
+                            LabelBarShadow ItemDescriptionLabel {
+                              GBC GBConstraints x=0;y=0;width=2;fill=horizontal
+                              java.lang.String text "Item description"
+                            }
+                            java.awt.ChoiceShadow PageLayout {
+                              [Ljava.lang.String; items 1,2,3
+                              GBC GBConstraints x=1;y=16
+                              sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                              java.lang.String selectedItem 1
+                            }
+                            java.awt.ChoiceShadow MediaType {
+                              [Ljava.lang.String; items text,graphics,image,audio,video,animation
+                              GBC GBConstraints x=1;y=2
+                              sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                              java.lang.String selectedItem text
+                            }
+                            java.awt.LabelShadow PreviewTimeLabel {
+                              GBC GBConstraints x=0;y=5
+                              java.lang.String text "Preview time:"
+                            }
+                            java.awt.LabelShadow DistributionTimeLabel {
+                              GBC GBConstraints x=0;y=7
+                              java.lang.String text "Distribution time:"
+                            }
+                            java.awt.LabelShadow ExpireTimeLabel {
+                              GBC GBConstraints x=0;y=9
+                              java.lang.String text "Expire time:"
+                            }
+                            java.awt.TextFieldShadow PreviewTime {
+                              GBC GBConstraints x=1;y=5;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow DistributionTime {
+                              GBC GBConstraints x=1;y=7;fill=horizontal
+                            }
+                            java.awt.TextFieldShadow ExpireTime {
+                              GBC GBConstraints x=1;y=9;fill=horizontal
+                            }
+                            java.awt.ChoiceShadow ItemUsage {
+                              [Ljava.lang.String; items "category frame,logo frame,content frame,service list frame,service tools frame"
+                              GBC GBConstraints x=1;y=10
+                              sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                              java.lang.String selectedItem "category frame"
+                            }
+                            java.awt.LabelShadow FileDescriptionLabel {
+                              GBC GBConstraints x=0;y=3
+                              java.lang.String text Description:
+                            }
+                            java.awt.TextFieldShadow FileDescription {
+                              GBC GBConstraints x=1;y=3;fill=horizontal
+                            }
+                          }
+                        }
+                        GBPanelShadow ButtonPanel {
+                          [I rowHeights 14
+                          GBC GBConstraints x=0;y=0;width=2;fill=both
+                          [I columnWidths 14,14,14
+                          [D rowWeights 0.0
+                          [D columnWeights 0.0,0.0,1.0
+                          child list {
+                            java.awt.ButtonShadow ApplyButton {
+                              GBC GBConstraints x=1;y=0
+                              java.lang.String text Apply
+                            }
+                            java.awt.ButtonShadow RemoveButton {
+                              GBC GBConstraints x=2;y=0
+                              java.lang.String text Remove
+                            }
+                            java.awt.ButtonShadow BrowseButton {
+                              GBC GBConstraints x=0;y=0
+                              java.lang.String text Browse...
+                            }
+                          }
+                        }
+                        ColumnListShadow ContentFiles {
+                          GBC GBConstraints x=1;y=1;fill=both
+                          java.lang.Boolean highlightItems true
+                          [Ljava.lang.String; headers "key=List of attached content files:"
+                        }
+                      }
+                    }
+                  }
+                }
+                GBPanelShadow PreferencesCard {
+                  [I rowHeights 14,14
+                  [I columnWidths 14
+                  java.lang.String layoutName Preferences
+                  java.lang.Boolean visible false
+                  [D rowWeights 0.0,1.0
+                  [D columnWeights 1.0
+                  child list {
+                    FI.ncscst.jws.OwnRadioButtonPanelShadow Preferences {
+                      [I rowHeights 14,14,14,14,14,14,14,14,14,14,14
+                      GBC GBConstraints x=0;y=0;fill=both
+                      [I columnWidths 14,14,14,14
+                      [D rowWeights 0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+                      [D columnWeights 0.0,1.0,0.0,1.0
+                      child list {
+                        LabelBarShadow BaseLabel {
+                          GBC GBConstraints x=0;y=0;width=4;fill=horizontal
+                          java.lang.String text Base
+                        }
+                        LabelBarShadow HTTPLabel {
+                          GBC GBConstraints x=0;y=2;width=4;fill=horizontal
+                          java.lang.String text HTTP
+                        }
+                        LabelBarShadow MailLabel {
+                          GBC GBConstraints x=0;y=5;width=4;fill=horizontal
+                          java.lang.String text Mail
+                        }
+                        java.awt.LabelShadow DocumentBaseLabel {
+                          GBC GBConstraints x=0;y=1
+                          java.lang.String text "Document base:"
+                        }
+                        java.awt.LabelShadow HTTPProxyLabel {
+                          GBC GBConstraints x=0;y=3
+                          java.lang.String text "HTTP Proxy:"
+                        }
+                        java.awt.LabelShadow UsernameLabel {
+                          GBC GBConstraints x=0;y=4
+                          java.lang.String text Username:
+                        }
+                        java.awt.LabelShadow SMTPServerLabel {
+                          GBC GBConstraints x=0;y=6
+                          java.lang.String text "SMTP Server:"
+                        }
+                        java.awt.LabelShadow EmailAddressLabel {
+                          GBC GBConstraints x=0;y=7
+                          java.lang.String text "Email address:"
+                        }
+                        java.awt.LabelShadow NoteLabel {
+                          GBC GBConstraints x=0;y=8
+                          java.lang.String text Note:
+                        }
+                        java.awt.TextFieldShadow DocumentBase {
+                          GBC GBConstraints x=1;y=1;width=3;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow HTTPProxy {
+                          GBC GBConstraints x=1;y=3;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow Username {
+                          GBC GBConstraints x=1;y=4;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow SMTPServer {
+                          GBC GBConstraints x=1;y=6;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow EmailAddress {
+                          GBC GBConstraints x=1;y=7;width=2;fill=horizontal
+                        }
+                        java.awt.LabelShadow HTTPProxyPortLabel {
+                          GBC GBConstraints x=2;y=3
+                          java.lang.String text Port:
+                        }
+                        java.awt.LabelShadow PasswordLabel {
+                          GBC GBConstraints x=2;y=4
+                          java.lang.String text Password:
+                        }
+                        java.awt.TextFieldShadow HTTPProxyPort {
+                          GBC GBConstraints x=3;y=3;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow Password {
+                          GBC GBConstraints x=3;y=4;fill=horizontal
+                          java.lang.Character echoCharacter #
+                        }
+                        java.awt.TextAreaShadow Note {
+                          GBC GBConstraints x=0;y=9;width=4;fill=both
+                          java.lang.Integer numRows 5
+                        }
+                        java.awt.ButtonShadow SavePreferencesButton {
+                          GBC GBConstraints x=0;y=10
+                          java.lang.String text "Save preferences"
+                        }
+                      }
+                    }
+                  }
+                }
+                GBPanelShadow PricesCard {
+                  [I rowHeights 14,14
+                  [I columnWidths 14
+                  java.lang.String layoutName Prices
+                  java.lang.Boolean visible false
+                  [D rowWeights 0.0,1.0
+                  [D columnWeights 1.0
+                  child list {
+                    FI.ncscst.jws.OwnRadioButtonPanelShadow Prices {
+                      [I rowHeights 14,14,14,14,14,14,14
+                      GBC GBConstraints x=0;y=0;fill=both
+                      [I columnWidths 14,14,14,14
+                      [D rowWeights 0.0,0.0,0.0,0.0,0.0,0.0,0.0
+                      [D columnWeights 0.0,1.0,1.0,1.0
+                      child list {
+                        LabelBarShadow PricesLabel {
+                          GBC GBConstraints x=0;y=0;width=4;fill=horizontal
+                          java.lang.String text Prices
+                        }
+                        java.awt.LabelShadow Statistics {
+                          GBC GBConstraints x=0;y=1
+                          java.lang.String text Statistics:
+                        }
+                        java.awt.LabelShadow Pricing {
+                          GBC GBConstraints x=0;y=2
+                          java.lang.String text Pricing:
+                        }
+                        java.awt.LabelShadow PriceClassLabel {
+                          GBC GBConstraints x=0;y=4
+                          java.lang.String text "Price class:"
+                        }
+                        java.awt.LabelShadow BonusClassLabel {
+                          GBC GBConstraints x=0;y=5
+                          java.lang.String text "Bonus class:"
+                        }
+                        java.awt.LabelShadow PriorityLabel {
+                          GBC GBConstraints x=0;y=6
+                          java.lang.String text Priority:
+                        }
+                        java.awt.LabelShadow PriceFixer {
+                          GBC GBConstraints x=0;y=3
+                          java.lang.String text "Price fixer:"
+                        }
+                        java.awt.CheckboxShadow StatisticsNeeded {
+                          GBC GBConstraints x=1;y=1
+                          java.lang.String text Needed
+                          java.lang.Boolean state true
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow NoStatistics {
+                          GBC GBConstraints x=2;y=1
+                          java.lang.String text "No statistics"
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow SubscriptionBased {
+                          GBC GBConstraints x=1;y=2
+                          java.lang.String text "Subscription based"
+                          java.lang.Boolean state true
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow ItemByItem {
+                          GBC GBConstraints x=2;y=2
+                          java.lang.String text "Item by item"
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow Both {
+                          GBC GBConstraints x=3;y=2
+                          java.lang.String text Both
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow CPandSP {
+                          GBC GBConstraints x=1;y=3
+                          java.lang.String text "CP and SP"
+                          java.lang.Boolean state true
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow SPAlone {
+                          GBC GBConstraints x=2;y=3
+                          java.lang.String text "SP alone"
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow CPAlone {
+                          GBC GBConstraints x=3;y=3
+                          java.lang.String text "CP alone"
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.ChoiceShadow PriceClass {
+                          [Ljava.lang.String; items 1,2
+                          GBC GBConstraints x=1;y=4
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                          java.lang.String selectedItem 1
+                        }
+                        java.awt.ChoiceShadow BonusClass {
+                          [Ljava.lang.String; items 1,2
+                          GBC GBConstraints x=1;y=5
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                          java.lang.String selectedItem 1
+                        }
+                        java.awt.ChoiceShadow Priority {
+                          [Ljava.lang.String; items 1,2,3,4,5,6,7,8,9,10
+                          GBC GBConstraints x=1;y=6
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                          java.lang.String selectedItem 1
+                        }
+                      }
+                    }
+                  }
+                }
+                GBPanelShadow CampaignDatesCard {
+                  [I rowHeights 14,14
+                  [I columnWidths 14
+                  java.lang.String layoutName "Campaign Dates"
+                  java.lang.Boolean visible false
+                  [D rowWeights 0.0,1.0
+                  [D columnWeights 1.0
+                  child list {
+                    FI.ncscst.jws.OwnRadioButtonPanelShadow CampaignDates {
+                      [I rowHeights 14,14,14
+                      GBC GBConstraints x=0;y=0;fill=both
+                      [I columnWidths 14,14,14,14,14,14
+                      [D rowWeights 0.0,0.0,0.0
+                      [D columnWeights 0.0,1.0,0.0,1.0,0.0,1.0
+                      child list {
+                        LabelBarShadow labelbar7 {
+                          GBC GBConstraints x=0;y=0;width=6;fill=horizontal
+                          java.lang.String text CampaignDates
+                        }
+                        java.awt.LabelShadow CampaignPreviewDateLabel {
+                          GBC GBConstraints x=0;y=1
+                          java.lang.String text "Preview date:"
+                        }
+                        java.awt.TextFieldShadow CampaignPreviewDate {
+                          GBC GBConstraints x=1;y=1;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow CampaignDistributionDate {
+                          GBC GBConstraints x=3;y=1;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow CampaignExpireDate {
+                          GBC GBConstraints x=5;y=1;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow CampaignPreviewTime {
+                          GBC GBConstraints x=1;y=2;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow CampaignDistributionTime {
+                          GBC GBConstraints x=3;y=2;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow CampaignExpireTime {
+                          GBC GBConstraints x=5;y=2;fill=horizontal
+                        }
+                        java.awt.LabelShadow CampaignPreviewTimeLabel {
+                          GBC GBConstraints x=0;y=2
+                          java.lang.String text "Preview time:"
+                        }
+                        java.awt.LabelShadow CDistributionDateLabel {
+                          GBC GBConstraints x=2;y=1
+                          java.lang.String text "Distribution date:"
+                        }
+                        java.awt.LabelShadow CampaignDistributionTimeLabel {
+                          GBC GBConstraints x=2;y=2
+                          java.lang.String text "Distribution time:"
+                        }
+                        java.awt.LabelShadow CampaignExpireDateLabel {
+                          GBC GBConstraints x=4;y=1
+                          java.lang.String text "Expire date:"
+                        }
+                        java.awt.LabelShadow CampaignExpireTimeLabel {
+                          GBC GBConstraints x=4;y=2
+                          java.lang.String text "Expire time:"
+                        }
+                      }
+                    }
+                  }
+                }
+                GBPanelShadow SpecialCard {
+                  [I rowHeights 14,14
+                  [I columnWidths 14
+                  java.lang.String layoutName Special
+                  java.lang.Boolean visible false
+                  [D rowWeights 0.0,1.0
+                  [D columnWeights 1.0
+                  child list {
+                    FI.ncscst.jws.OwnRadioButtonPanelShadow Special {
+                      [I rowHeights 14,14,14,14,14,14,14
+                      GBC GBConstraints x=0;y=0;fill=both
+                      [I columnWidths 14,14,14,14,14,14
+                      [D rowWeights 0.0,0.0,0.0,0.0,0.0,0.0,0.0
+                      [D columnWeights 0.0,1.0,1.0,1.0,1.0,1.0
+                      child list {
+                        java.awt.LabelShadow Notification {
+                          GBC GBConstraints x=0;y=0
+                          java.lang.String text Notification:
+                        }
+                        java.awt.LabelShadow TemplateType {
+                          GBC GBConstraints x=0;y=2
+                          java.lang.String text "Template type:"
+                        }
+                        java.awt.LabelShadow LocationInfo {
+                          GBC GBConstraints x=0;y=1
+                          java.lang.String text "Location info:"
+                        }
+                        java.awt.LabelShadow TemplateFileLabel {
+                          GBC GBConstraints x=0;y=3
+                          java.lang.String text "Template file:"
+                        }
+                        java.awt.LabelShadow Customisation {
+                          GBC GBConstraints x=0;y=4
+                          java.lang.String text Customisation:
+                        }
+                        java.awt.LabelShadow Layout1Label {
+                          GBC GBConstraints x=0;y=6
+                          java.lang.String text "Layout #1:"
+                        }
+                        java.awt.CheckboxShadow NotificationNeeded {
+                          GBC GBConstraints x=1;y=0
+                          java.lang.String text Needed
+                          java.lang.Boolean state true
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow WhatsNew {
+                          GBC GBConstraints x=2;y=0
+                          java.lang.String text "What's new"
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow NoNotification {
+                          GBC GBConstraints x=3;y=0
+                          java.lang.String text "No notification"
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow Manual {
+                          GBC GBConstraints x=1;y=1
+                          java.lang.String text Manual
+                          java.lang.Boolean state true
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow Automatic {
+                          GBC GBConstraints x=2;y=1
+                          java.lang.String text Automatic
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow Normal {
+                          GBC GBConstraints x=1;y=2
+                          java.lang.String text Normal
+                          java.lang.Boolean state true
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow Advanced {
+                          GBC GBConstraints x=2;y=2
+                          java.lang.String text Advanced
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow NoTemplate {
+                          GBC GBConstraints x=3;y=2
+                          java.lang.String text "No template"
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow User {
+                          GBC GBConstraints x=1;y=4
+                          java.lang.String text User
+                          java.lang.Boolean state true
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        java.awt.CheckboxShadow SP {
+                          GBC GBConstraints x=2;y=4
+                          java.lang.String text SP
+                          sunsoft.jws.visual.rt.type.AnchorEnum anchor west
+                        }
+                        LabelBarShadow NumberOfPagesLabel {
+                          GBC GBConstraints x=0;y=5;width=6;fill=horizontal
+                          java.lang.String text "Number of pages"
+                        }
+                        java.awt.LabelShadow Layout2Label {
+                          GBC GBConstraints x=2;y=6
+                          java.lang.String text "Layout #2:"
+                        }
+                        java.awt.LabelShadow Layout3Label {
+                          GBC GBConstraints x=4;y=6
+                          java.lang.String text "Layout #3:"
+                        }
+                        java.awt.TextFieldShadow Layout1 {
+                          GBC GBConstraints x=1;y=6;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow Layout2 {
+                          GBC GBConstraints x=3;y=6;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow Layout3 {
+                          GBC GBConstraints x=5;y=6;fill=horizontal
+                        }
+                        java.awt.TextFieldShadow TemplateFile {
+                          GBC GBConstraints x=1;y=3;width=5;fill=horizontal
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+            java.awt.TextAreaShadow Message {
+              GBC GBConstraints x=0;y=2;fill=both
+              java.lang.Integer numRows 3
+              java.lang.Boolean editable false
+            }
+          }
+        }
+        java.awt.MenuBarShadow MetadataMenuBar {
+          java.awt.Font font name=Dialog;style=bold;size=12
+          child list {
+            java.awt.MenuShadow FileMenu {
+              java.lang.String text File
+              java.awt.Font font name=Dialog;style=bold;size=12
+              java.lang.Boolean canTearOff false
+              child list {
+                java.awt.MenuItemShadow LoadItem {
+                  java.lang.String text Load...
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+                java.awt.MenuItemShadow SaveItem {
+                  java.lang.String text Save...
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+                java.awt.MenuItemShadow ClearItem {
+                  java.lang.String text Clear
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+                java.awt.MenuItemShadow ExitItem {
+                  java.lang.String text Exit
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+              }
+            }
+            java.awt.MenuShadow ToolsMenu {
+              java.lang.String text Tools
+              java.awt.Font font name=Dialog;style=bold;size=12
+              java.lang.Boolean canTearOff false
+              child list {
+                java.awt.MenuItemShadow ExtractFilesItem {
+                  java.lang.String text "Extract files..."
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+                java.awt.MenuItemShadow SaveAndSendItem {
+                  java.lang.String text "Save and Send..."
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+                java.awt.MenuItemShadow CreatePackageItem {
+                  java.lang.String text "Create package..."
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+                java.awt.MenuItemShadow DeliverPackageItem {
+                  java.lang.String text "Deliver package..."
+                  java.awt.Font font name=Dialog;style=bold;size=12
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    java.awt.FileDialogShadow LoadFileDialog {
+      java.lang.String title Load
+      java.awt.Dimension layoutSize width=0;height=0
+      java.awt.Point layoutLocation x=0;y=0
+    }
+    java.awt.FileDialogShadow SaveFileDialog {
+      java.lang.String title Save
+      java.awt.Dimension layoutSize width=0;height=0
+      sunsoft.jws.visual.rt.type.ModeEnum mode save
+      java.awt.Point layoutLocation x=0;y=0
+    }
+  }
+}

@@ -1,0 +1,1 @@
+%windir%\system32\java FI.realitymodeler.gps.LiveMap

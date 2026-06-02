@@ -1,0 +1,5 @@
+#if [[ "${OSTYPE}" =~ haloo.* ]]
+if test "${OSTYPE}" =~ haloo.*
+then
+echo darwin
+fi

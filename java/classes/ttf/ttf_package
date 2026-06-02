@@ -1,0 +1,58 @@
+rm -frv $JAVAHOME/ttf
+mkdir -p $JAVAHOME/ttf
+mkdir -p $JAVAHOME/ttf/bin
+mkdir -p $JAVAHOME/ttf/lib
+mkdir -p $JAVAHOME/ttf/lib/ext
+mkdir -p $JAVAHOME/ttf/classes
+mkdir -p $JAVAHOME/ttf/classes/FI/realitymodeler/common
+mkdir -p $JAVAHOME/ttf/classes/FI/realitymodeler/beans
+mkdir -p $JAVAHOME/ttf/classes/FI/realitymodeler/sqlbean
+mkdir -p $JAVAHOME/ttf/classes/FI/realitymodeler/xml
+cp -v $JAVAHOME/classes/FI/realitymodeler/common/*.class $JAVAHOME/ttf/classes/FI/realitymodeler/common/
+cp -v $JAVAHOME/classes/FI/realitymodeler/beans/*.class $JAVAHOME/ttf/classes/FI/realitymodeler/beans/
+cp -v $JAVAHOME/classes/FI/realitymodeler/sqlbean/*.class $JAVAHOME/ttf/classes/FI/realitymodeler/sqlbean/
+cp -v $JAVAHOME/classes/FI/realitymodeler/xml/*.class $JAVAHOME/ttf/classes/FI/realitymodeler/xml/
+cd $JAVAHOME/ttf/classes
+$JAVA_HOME/bin/jar cvf $JAVAHOME/ttf/lib/ext/FI_realitymodeler_beans.jar FI/realitymodeler/beans
+$JAVA_HOME/bin/jar cvf $JAVAHOME/ttf/lib/ext/FI_realitymodeler_common.jar FI/realitymodeler/common
+$JAVA_HOME/bin/jar cvf $JAVAHOME/ttf/lib/ext/FI_realitymodeler_sqlbean.jar FI/realitymodeler/sqlbean
+$JAVA_HOME/bin/jar cvf $JAVAHOME/ttf/lib/ext/FI_realitymodeler_xml.jar FI/realitymodeler/xml
+cd $JAVAHOME/ttf/
+rm -rv $JAVAHOME/ttf/classes
+cp -v $JAVAHOME/crimson-1.1.3/crimson.jar $JAVAHOME/ttf/lib/ext
+cp -v $JAVAHOME/mysql-connector-java-3.0.15-ga/mysql-connector-java-3.0.15-ga-bin.jar $JAVAHOME/ttf/lib/ext
+cp -v $JAVA_HOME/jre/bin/ttf_install.exe $JAVAHOME/ttf/bin
+mkdir -p $JAVAHOME/ttf/xml
+mkdir -p $JAVAHOME/ttf/webpages
+cp -v $JAVAHOME/classes/FI/realitymodeler/common/mime_types $JAVAHOME/ttf/xml
+cp -v $JAVAHOME/classes/ttf/xml/*.* $JAVAHOME/ttf/xml
+cp -v $JAVAHOME/classes/ttf/ttf_db_init $JAVAHOME/ttf/xml
+cp -v $JAVAHOME/classes/ttf/server.xml $JAVAHOME/ttf/xml
+cp -rv $JAVAHOME/classes/ttf/webpages $JAVAHOME/ttf/webpages
+cp -v $JAVAHOME/classes/ttf/sr.bat $JAVAHOME/ttf/xml
+cp -v $JAVAHOME/classes/ttf/sws.bat $JAVAHOME/ttf/xml
+cp -v $JAVAHOME/classes/ttf/ssws.bat $JAVAHOME/ttf/xml
+cp -v $JAVAHOME/classes/ttf/ttf_db_init $JAVAHOME/ttf/xml
+cp -v $JAVAHOME/classes/ttf/ttf_servlet_init $JAVAHOME/ttf
+cp -v $JAVAHOME/classes/ttf/setup.bat $JAVAHOME/ttf
+cp -v $JAVAHOME/classes/ttf/setup $JAVAHOME/ttf
+chmod +x $JAVAHOME/ttf/setup
+cp -v $JAVAHOME/classes/ttf/*.class $JAVAHOME/ttf
+cp -v $JAVAHOME/classes/ttf/ttf_install.java $JAVAHOME/ttf
+cp -v $JAVAHOME/classes/ttf/ttf_install.cpp $JAVAHOME/ttf
+cp -v $JAVAHOME/classes/ttf/README $JAVAHOME/ttf
+if test "$1" != ""
+then
+mkdir -p $JAVAHOME/ttf/src
+mkdir -p $JAVAHOME/ttf/src/FI/realitymodeler/common
+mkdir -p $JAVAHOME/ttf/src/FI/realitymodeler/beans/
+mkdir -p $JAVAHOME/ttf/src/FI/realitymodeler/ldapbean/
+mkdir -p $JAVAHOME/ttf/src/FI/realitymodeler/xml/
+mkdir -p $JAVAHOME/ttf/src/ttf/
+cp -v $JAVAHOME/classes/FI/realitymodeler/common/*.java $JAVAHOME/ttf/src/FI/realitymodeler/common/
+cp -v $JAVAHOME/classes/FI/realitymodeler/beans/*.java $JAVAHOME/ttf/src/FI/realitymodeler/beans/
+cp -v $JAVAHOME/classes/FI/realitymodeler/sqlbean/*.java $JAVAHOME/ttf/src/FI/realitymodeler/ldapbean/
+cp -v $JAVAHOME/classes/FI/realitymodeler/xml/*.java $JAVAHOME/ttf/src/FI/realitymodeler/xml/
+cp -rv $JAVAHOME/classes/ttf/* $JAVAHOME/ttf/src/ttf/
+rm -frv $JAVAHOME/ttf/src/ttf/*.class
+fi

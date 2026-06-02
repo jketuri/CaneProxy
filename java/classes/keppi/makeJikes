@@ -1,0 +1,10 @@
+cd ../libiconv
+../libiconv-1.9.2/configure --enable-extra-encodings --enable-static --disable-shared \
+CXXFLAGS=-O2
+make
+cd ../jikes
+../jikes-1.22/configure \
+CXXFLAGS=-O2 \
+CPPFLAGS=-I`cd ../libiconv/include;pwd` \
+LDFLAGS=-L`cd ../libiconv/lib/.libs;pwd`
+make

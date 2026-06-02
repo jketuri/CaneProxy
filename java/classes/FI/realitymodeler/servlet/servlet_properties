@@ -1,0 +1,20 @@
+
+# properties file for servletrunner
+
+servlet.fax.code=FI.ncscst.servlet.Fax
+servlet.fax.initArgs=\
+	mercuryDirectory=D:\\MERCURY\
+	,coverPageDirectory=D:\\COVERPAGES\
+	,NAMPNotifyMode=1\
+	,testFormActionURL=http://namp/cgi/wwgcgitestmx.pl\
+#	,inetServerHost=namp\
+	,waitMins=1
+servlet.weather.code=FI.ncscst.servlet.Weather
+servlet.weather.initArgs=\
+	source=ftp://ftp.smhi.se/ftp/Europol/\
+	,username=Europol\
+	,password=europ_Pa\
+	,cleaningMins=10080\
+	,delayMins=5\
+	,areas=komprog_europol;kommuner.dat;worldprgeuropol;resorter.dat;golfprogeuropol;golforter.dat\
+	,hours=5;10;15

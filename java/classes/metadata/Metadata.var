@@ -1,0 +1,4 @@
+Category=news,city info,travel,finance,knowledge,entertainment,communication
+ContentProvider=Bertelsmann,Datanord,Reuters
+MediaType=text,graphics,image,audio,video,animation
+ItemUsage=category frame,logo frame,content frame,service list frame,service tools frame

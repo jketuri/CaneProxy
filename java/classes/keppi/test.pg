@@ -1,0 +1,52 @@
+/*
+ * A very simple "Hello, World!" workload
+ */
+
+// this is just one of the simplest workloads that can produce hits
+// never use this workload for benchmarking
+
+
+// SimpleContent defines properties of content that the server generates;
+// if you get no hits, set SimpleContent.obj_life_cycle to cntStatic, which
+// is defined in workloads/include/contents.pg
+Content SimpleContent = {
+	size = exp(13KB); // response sizes distributed exponentially
+	cachable = 80%;   // 20% of content is uncachable
+};
+
+// a primitive server cleverly labeled "S101"
+// normally, you would specify more properties,
+// but we will mostly rely on defaults for now
+Server S = {
+	kind = "S101"; 
+	contents = [ SimpleContent ];
+	direct_access = contents;
+
+	//addresses = ['127.0.0.1:9090' ]; // where to create these server agents
+	addresses = ['10.9.34.54:9090' ]; // where to create these server agents
+	idle_pconn_tout = 5sec;
+};
+
+// a primitive robot
+Robot R = {
+	kind = "R101";
+	pop_model = { pop_distr = popUnif(); };
+	recurrence = 55% / SimpleContent.cachable; // adjusted to get 55% DHR
+        req_rate = 1/sec;
+
+	origins = S.addresses;      // where the origin servers are
+	// addresses = ['127.0.0.1' ]; // where these robot agents will be created
+	addresses = ['10.9.34.54' ** 1 ]; // where these robot agents will be created
+};
+
+Phase P = {
+        name = "phase";
+        goal.duration = 1min;
+	load_factor_beg = 1;
+	load_factor_end = 1;
+};
+
+schedule(P);
+
+// commit to using these servers and robots
+use(S, R);

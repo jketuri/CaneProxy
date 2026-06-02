@@ -1,0 +1,30 @@
+#!/bin/bash
+
+check()
+{
+    if test "$?" != "0"
+	then
+	exit 1
+    fi
+}
+
+case "$1" in
+    -install)
+        sed -e "s%^\(.*\){PROGRAMDIR}\(.*\)$%\1`pwd`\2%g" -e "s%^\(.*\){USER}\(.*\)$%\1`basename ${HOME}`\2%g" -e "s%^\(.*\){HOME}\(.*\)$%\1${HOME}\2%g" <FI.realitymodeler.KeppiProxy.plist >FI.realitymodeler.KeppiProxy.plist.out
+        check
+        mv -v ./FI.realitymodeler.KeppiProxy.plist.out /Library/LaunchDaemons/FI.realitymodeler.KeppiProxy.plist
+        check
+        chown root:wheel /Library/LaunchDaemons/FI.realitymodeler.KeppiProxy.plist
+        check
+        launchctl load -w /Library/LaunchDaemons/FI.realitymodeler.KeppiProxy.plist
+        check
+	;;
+    -remove)
+        launchctl unload -w /Library/LaunchDaemons/FI.realitymodeler.KeppiProxy.plist
+        check
+	;;
+    *)
+	echo "Usage: ./w3service_mac {-install|-remove}"
+	exit 1
+	;;
+esac

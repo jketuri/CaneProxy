@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+<xml:useBean id="busi_card" class="FI.realitymodeler.ldapbean.LdapBean"/>
+<template>
+	<do type="prev">
+		<prev/>
+	</do>
+</template>
+<xml:includeIf name="busi_card" property="result" value="foundOne">
+	<card id="a">
+		<p>
+			<xml:getProperty name="busi_card" property="attribute:a" placeholder="" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:b" placeholder="" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:c" placeholder="" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:d" placeholder="" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:e" placeholder="" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:f" placeholder="" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:g" placeholder="" remove="&#x0d;"/><br/>
+			Fax: <xml:getProperty name="busi_card" property="attribute:h" placeholder="" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:i" placeholder="" pattern="&lt;a href=&quot;mailto:{}&quot;&gt;{}&lt;/a&gt;" remove="&#x0d;"/><br/>
+			<xml:getProperty name="busi_card" property="attribute:j" placeholder="" pattern="&lt;a href=&quot;{}&quot;&gt;{}&lt;/a&gt;" remove="&#x0d;"/><br/>
+			<a href="#b">Free text</a><br/>
+			<a href="#c">Message</a><br/>
+		</p>
+	</card>
+	<card id="b">
+		<p>
+			<xml:getProperty name="busi_card" property="attribute:k" placeholder="" remove="&#x0d;"/>
+		</p>
+	</card>
+	<card id="c">
+		<p>
+			<xml:getProperty name="busi_card" property="attribute:l" placeholder="" remove="&#x0d;"/>
+		</p>
+	</card>
+</xml:includeIf>
+<xml:includeIf name="busi_card" property="result" value="foundMany">
+	<card id="d">
+		<p>
+			<do type="accept" label="Display">
+				<go method="get" href="busi_card.wml">
+					<postfield name="b" value="$(b)"/>
+				</go>
+			</do>
+			<select name="b">
+				<xml:loop name="busi_card" property="queryResult" propertyElement="r" charLimit="700">
+					<xml:getProperty name="r" property="attribute:b" placeholder="" pattern="&lt;option value=&quot;{}&quot;&gt;{}&lt;/option&gt;" remove="&#x0d;"/>
+				</xml:loop>
+			</select>
+			<xml:excludeIf name="busi_card" property="loopEnded" value="true">
+				<do type="" label="Next" name="Next">
+					<go method="get" href="busi_card.wml">
+						<xml:getProperty name="busi_card" property="userParameter:z" pattern="&lt;postfield name=&quot;z&quot; value=&quot;{}&quot;/&gt;"/>
+						<xml:includeIf name="busi_card" property="custom:useSelectionList" value="true">
+							<xml:getProperty name="busi_card" property="userParameter:y" pattern="&lt;postfield name=&quot;y&quot; value=&quot;{}&quot;/&gt;"/>
+						</xml:includeIf>
+						<xml:getProperty name="busi_card" property="newSkipNumber" pattern="&lt;postfield name=&quot;x&quot; value=&quot;{}&quot;/&gt;"/>
+					</go>
+				</do>
+			</xml:excludeIf>
+		</p>
+	</card>
+</xml:includeIf>
+<xml:includeIf name="busi_card" property="result" value="failed">
+	<card id="e">
+		<p>
+			Keyword: <input name="z"/><br/>
+			<xml:includeIf name="busi_card" property="custom:useSelectionList" value="true">
+				Field: <select name="y">
+					<option value="Employee name">Employee name</option>
+					<option value="Title">Title</option>
+				</select>
+			</xml:includeIf>
+			<do type="accept" label="Search">
+				<go method="get" href="busi_card.wml">
+					<postfield name="z" value="$(z)"/>
+					<xml:includeIf name="busi_card" property="custom:useSelectionList" value="true">
+						<postfield name="y" value="$(y)"/>
+					</xml:includeIf>
+				</go>
+			</do>
+		</p>
+	</card>
+</xml:includeIf>
+</wml>

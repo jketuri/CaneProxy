@@ -1,0 +1,91 @@
+; dlltool --base-file C:\WINNT\TEMP/cca02228.base --output-exp FI_realitymodeler_native.exp -v --dllname FI_realitymodeler_native.dll --add-stdcall-alias --output-def native.def --exclude-symbol=DllMainCRTStartup@12 --def C:\WINNT\TEMP/cca02228.def
+EXPORTS
+	_ZN7Context13getBufferSizeEv @ 1 ; Context::getBufferSize()
+	Java_FI_realitymodeler_server_Native_construct@8 @ 2 ; 
+	Java_FI_realitymodeler_server_Native_destroy0 = Java_FI_realitymodeler_server_Native_destroy0@12 @ 3 ; 
+	Java_FI_realitymodeler_server_Native_destroy0@12 @ 4 ; 
+	Java_FI_realitymodeler_server_Native_init0 = Java_FI_realitymodeler_server_Native_init0@16 @ 5 ; 
+	Java_FI_realitymodeler_server_Native_init0@16 @ 6 ; 
+	Java_FI_realitymodeler_server_Native_initialize = Java_FI_realitymodeler_server_Native_initialize@8 @ 7 ; 
+	Java_FI_realitymodeler_server_Native_initialize@8 @ 8 ; 
+	Java_FI_realitymodeler_server_Native_service0 = Java_FI_realitymodeler_server_Native_service0@16 @ 9 ; 
+	Java_FI_realitymodeler_server_Native_service0@16 @ 10 ; 
+	Java_FI_realitymodeler_server_W3Server_checkPassword = Java_FI_realitymodeler_server_W3Server_checkPassword@20 @ 11 ; 
+	Java_FI_realitymodeler_server_W3Server_checkPassword@20 @ 12 ; 
+	Java_FI_realitymodeler_server_W3Server_getAccountName = Java_FI_realitymodeler_server_W3Server_getAccountName@16 @ 13 ; 
+	Java_FI_realitymodeler_server_W3Server_getAccountName@16 @ 14 ; 
+	Java_FI_realitymodeler_server_W3Server_initialize = Java_FI_realitymodeler_server_W3Server_initialize@8 @ 15 ; 
+	Java_FI_realitymodeler_server_W3Server_initialize@8 @ 16 ; 
+	Java_FI_realitymodeler_server_W3Server_isRoot = Java_FI_realitymodeler_server_W3Server_isRoot@8 @ 17 ; 
+	Java_FI_realitymodeler_server_W3Server_isRoot@8 @ 18 ; 
+	Java_FI_realitymodeler_server_W3Server_setGroup = Java_FI_realitymodeler_server_W3Server_setGroup@12 @ 19 ; 
+	Java_FI_realitymodeler_server_W3Server_setGroup@12 @ 20 ; 
+	Java_FI_realitymodeler_server_W3Server_setUser = Java_FI_realitymodeler_server_W3Server_setUser@12 @ 21 ; 
+	Java_FI_realitymodeler_server_W3Server_setUser@12 @ 22 ; 
+	Java_FI_realitymodeler_server_W3Server_waitStop = Java_FI_realitymodeler_server_W3Server_waitStop@12 @ 23 ; 
+	Java_FI_realitymodeler_server_W3Server_waitStop@12 @ 24 ; 
+	_ZN6Native16getInitParameterEPc @ 25 ; Native::getInitParameter(char*)
+	_ZN6Native3logEPc @ 26 ; Native::log(char*)
+	_ZN7Context10getCookiesEv @ 27 ; Context::getCookies()
+	_ZN7Context10getHeadersEPc @ 28 ; Context::getHeaders(char*)
+	_ZN7Context10getSessionEv @ 29 ; Context::getSession()
+	_ZN7Context11flushBufferEv @ 30 ; Context::flushBuffer()
+	_ZN7Context11getAuthTypeEv @ 31 ; Context::getAuthType()
+	_ZN7Context11getPathInfoEv @ 32 ; Context::getPathInfo()
+	_ZN7Context11getProtocolEv @ 33 ; Context::getProtocol()
+	_ZN7Context11getRealPathEPc @ 34 ; Context::getRealPath(char*)
+	_ZN7Context11isCommittedEv @ 35 ; Context::isCommitted()
+	_ZN7Context12addIntHeaderEPcl @ 36 ; Context::addIntHeader(char*, long)
+	_ZN7Context12getAttributeEPc @ 37 ; Context::getAttribute(char*)
+	_ZN7Context12getIntHeaderEPcl @ 38 ; Context::getIntHeader(char*, long)
+	_ZN7Context12getParameterEPc @ 39 ; Context::getParameter(char*)
+	_ZN7Context12isUserInRoleEPc @ 40 ; Context::isUserInRole(char*)
+	_ZN7Context12sendRedirectEPc @ 41 ; Context::sendRedirect(char*)
+	_ZN7Context12setAttributeEPcS0_ @ 42 ; Context::setAttribute(char*, char*)
+	_ZN7Context12setIntHeaderEPcl @ 43 ; Context::setIntHeader(char*, long)
+	_ZN7Context13addDateHeaderEPcx @ 44 ; Context::addDateHeader(char*, long long)
+	Java_FI_realitymodeler_server_Native_construct = Java_FI_realitymodeler_server_Native_construct@8 @ 45 ; 
+	_ZN7Context13getDateHeaderEPcx @ 46 ; Context::getDateHeader(char*, long long)
+	_ZN7Context13getHeaderNameEl @ 47 ; Context::getHeaderName(long)
+	_ZN7Context13getRemoteAddrEv @ 48 ; Context::getRemoteAddr()
+	_ZN7Context13getRemoteHostEv @ 49 ; Context::getRemoteHost()
+	_ZN7Context13getRemoteUserEv @ 50 ; Context::getRemoteUser()
+	_ZN7Context13getRequestURIEv @ 51 ; Context::getRequestURI()
+	_ZN7Context13getServerNameEv @ 52 ; Context::getServerName()
+	_ZN7Context13getServerPortEv @ 53 ; Context::getServerPort()
+	_ZN7Context13setBufferSizeEl @ 54 ; Context::setBufferSize(long)
+	_ZN7Context13setDateHeaderEPcx @ 55 ; Context::setDateHeader(char*, long long)
+	_ZN7Context14containsHeaderEPc @ 56 ; Context::containsHeader(char*)
+	_ZN7Context14getContentTypeEv @ 57 ; Context::getContentType()
+	_ZN7Context14getContextPathEv @ 58 ; Context::getContextPath()
+	_ZN7Context14getHeaderNamesEv @ 59 ; Context::getHeaderNames()
+	_ZN7Context14getQueryStringEv @ 60 ; Context::getQueryString()
+	_ZN7Context14getServletPathEv @ 61 ; Context::getServletPath()
+	_ZN7Context14setContentTypeEPc @ 62 ; Context::setContentType(char*)
+	_ZN7Context15removeAttributeEPc @ 63 ; Context::removeAttribute(char*)
+	_ZN7Context16getContentLengthEv @ 64 ; Context::getContentLength()
+	_ZN7Context16getUserPrincipalEv @ 65 ; Context::getUserPrincipal()
+	_ZN7Context16setContentLengthEl @ 66 ; Context::setContentLength(long)
+	_ZN7Context17encodeRedirectURLEPc @ 67 ; Context::encodeRedirectURL(char*)
+	_ZN7Context17getAttributeNamesEv @ 68 ; Context::getAttributeNames()
+	_ZN7Context17getHeaderByNumberEl @ 69 ; Context::getHeaderByNumber(long)
+	_ZN7Context17getParameterNamesEv @ 70 ; Context::getParameterNames()
+	_ZN7Context17getPathTranslatedEv @ 71 ; Context::getPathTranslated()
+	_ZN7Context18getParameterValuesEPc @ 72 ; Context::getParameterValues(char*)
+	_ZN7Context20getCharacterEncodingEv @ 73 ; Context::getCharacterEncoding()
+	_ZN7Context21getRequestedSessionIdEv @ 74 ; Context::getRequestedSessionId()
+	_ZN7Context4readEii @ 75 ; Context::read(int, int)
+	_ZN7Context5resetEv @ 76 ; Context::reset()
+	_ZN7Context5writeEii @ 77 ; Context::write(int, int)
+	_ZN7Context8isSecureEv @ 78 ; Context::isSecure()
+	_ZN7Context9addCookieEPcS0_ @ 79 ; Context::addCookie(char*, char*)
+	_ZN7Context9addHeaderEPcS0_ @ 80 ; Context::addHeader(char*, char*)
+	_ZN7Context9encodeURLEPc @ 81 ; Context::encodeURL(char*)
+	_ZN7Context9getHeaderEPc @ 82 ; Context::getHeader(char*)
+	_ZN7Context9getMethodEv @ 83 ; Context::getMethod()
+	_ZN7Context9getSchemeEv @ 84 ; Context::getScheme()
+	_ZN7Context9sendErrorElPc @ 85 ; Context::sendError(long, char*)
+	_ZN7Context9setHeaderEPcS0_ @ 86 ; Context::setHeader(char*, char*)
+	_ZN7Context9setStatusElPc @ 87 ; Context::setStatus(long, char*)
+	dllMain = dllMain@12 @ 88 ; 
+	dllMain@12 @ 89 ; 

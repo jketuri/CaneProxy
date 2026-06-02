@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Disabled</key>
+	<true/>
+	<key>Label</key>
+	<string>FI.realitymodeler.KeppiProxy</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>{PROGRAMDIR}/keppi</string>
+		<string>launch</string>
+		<string>{HOME}</string>
+	</array>
+        <key>OnDemand</key>
+        <false/>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>UserName</key>
+	<string>{USER}</string>
+	<key>WorkingDirectory</key>
+	<string>{PROGRAMDIR}</string>
+	<key>StandardErrorPath</key>
+	<string>{PROGRAMDIR}/std_err</string>
+	<key>StandardOutPath</key>
+	<string>{PROGRAMDIR}/std_out</string>
+</dict>
+</plist>

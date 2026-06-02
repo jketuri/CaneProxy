@@ -1,0 +1,44 @@
+
+# makefile for Linux
+
+ifdef M64
+BIN=$(JAVAHOME)/bin64
+MEM64=-m64
+else
+BIN=$(JAVAHOME)/bin
+MEM64=
+endif
+ifdef D
+ifdef M64
+OBJ=$(JAVAHOME)/debug64
+else
+DEBUG=$(JAVAHOME)/debug
+endif
+DEBUG_C=-g
+else
+DEBUG=
+DEBUG_C=
+ifdef M64
+OBJ=$(JAVAHOME)/obj64
+else
+OBJ=$(JAVAHOME)/obj
+endif
+endif
+
+JAVAC=$(JAVA_HOME)/bin/javac
+JAVAH=$(JAVA_HOME)/bin/javah
+OPENSSL := $(JAVAHOME)/openssl-engine-0.9.6c
+CLL=g++ -D_REENTRANT -D_GNU_SOURCE -I$(JAVA_HOME)/include -I$(JAVA_HOME)/include/genunix -I$(JAVA_HOME)/include/linux -I$(OPENSSL)/include -O3 -c -fPIC $(MEM64) $(DEBUG_C) -o $@ $<
+
+all:									$(BIN)/libFI_realitymodeler_servlet.so
+
+$(BIN)/libFI_realitymodeler_servlet.so:	$(OBJ)/WordController.o
+	g++ $(MEM64) -o $@ -shared $^
+	ls -l $@
+
+$(OBJ)/WordController.o:				WordController.cpp WordController.java
+	$(JAVAH) -jni FI.realitymodeler.servlet.WordController
+	$(CLL)
+
+$(OBJ)/%.o : %.cpp
+	$(CLL)

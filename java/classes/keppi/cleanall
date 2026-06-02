@@ -1,0 +1,11 @@
+pushd $JAVAHOME/classes
+if test "$?" != "0"
+then
+exit 1
+fi
+rm -f `find . -name "*.class" -o -name "*~"`
+if test "$?" != "0"
+then
+exit 1
+fi
+popd

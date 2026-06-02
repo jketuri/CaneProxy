@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<page>
+<xml:useBean id="cal" class="FI.realitymodeler.calbean.CalBean"/>
+<content name="a">
+	<headline>Contact</headline>
+	<procedure name="contact" label="Perform">
+		<record>
+			<fullname name="cn">
+				<label>Full name:</label>
+				<value><xml:getProperty name="cal" property="cn" placeholder="" remove="&#x0d;"/></value>
+			</fullname>
+			<organization name="o">
+				<label>Organization:</label>
+				<value><xml:getProperty name="cal" property="o" placeholder="" remove="&#x0d;"/></value>
+			</organization>
+			<title name="te">
+				<label>Title:</label>
+				<value><xml:getProperty name="cal" property="te" placeholder="" remove="&#x0d;"/></value>
+			</title>
+			<address name="se">
+				<label>Address:</label>
+				<value><xml:getProperty name="cal" property="se" placeholder="" remove="&#x0d;"/></value>
+			</address>
+			<workphone name="tn">
+				<label>Work Phone:</label>
+				<value><xml:getProperty name="cal" property="tn" placeholder="" remove="&#x0d;"/></value>
+			</workphone>
+			<homephone name="hp">
+				<label>Home Phone:</label>
+				<value><xml:getProperty name="cal" property="hp" placeholder="" remove="&#x0d;"/></value>
+			</homephone>
+			<fax name="ft">
+				<label>Fax:</label>
+				<value><xml:getProperty name="cal" property="ft" placeholder="" remove="&#x0d;"/></value>
+			</fax>
+			<mobile name="me">
+				<label>Mobile:</label>
+				<value><xml:getProperty name="cal" property="me" placeholder="" remove="&#x0d;"/></value>
+			</mobile>
+			<email name="el">
+				<label>Email:</label>
+				<value><xml:getProperty name="cal" property="el" placeholder="" remove="&#x0d;"/></value>
+			</email>
+			<url name="ph">
+				<label>URL:</label>
+				<value><xml:getProperty name="cal" property="ph" placeholder="" remove="&#x0d;"/></value>
+			</url>
+			<categories name="cg">
+				<label>Categories:</label>
+				<value><xml:getProperty name="cal" property="cg" placeholder="" remove="&#x0d;"/></value>
+			</categories>
+			<journal name="jl">
+				<label>Journal:</label>
+				<value><xml:getProperty name="cal" property="jl" placeholder="" remove="&#x0d;"/></value>
+			</journal>
+			<description name="cmt">
+				<label>Description:</label>
+				<value><xml:getProperty name="cal" property="cmt" placeholder="" remove="&#x0d;"/></value>
+			</description>
+			<classification name="cf">
+				<label>Classification:</label>
+				<choice>Public</choice>
+				<choice>Private</choice>
+				<choice>Confidential</choice>
+				<value><xml:getProperty name="cal" property="cf" placeholder="" remove="&#x0d;"/></value>
+			</classification>
+			<action name="a">
+				<label>Action:</label>
+				<choice>Search</choice>
+				<choice>Call</choice>
+				<choice>Message</choice>
+				<choice>Meeting</choice>
+				<choice>Save</choice>
+				<choice>Remove</choice>
+				<value><xml:getProperty name="cal" property="a" placeholder="" remove="&#x0d;"/></value>
+			</action>
+		</record>
+	</procedure>
+</content>
+</page>

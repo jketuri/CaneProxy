@@ -1,0 +1,1 @@
+cd %javahome%\classes\FI\realitymodeler\sql

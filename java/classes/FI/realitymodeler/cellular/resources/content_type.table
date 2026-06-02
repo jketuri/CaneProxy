@@ -1,0 +1,57 @@
+
+# content type table
+
+# content type									code
+*/*											=	0x00
+text/*										=	0x01
+text/html									=	0x02
+text/plain									=	0x03
+text/x-hdml									=	0x04
+text/x-ttml									=	0x05
+text/x-vCalendar							=	0x06
+text/x-vCard								=	0x07
+text/vnd.wap.wml							=	0x08
+text/vnd.wap.wmlscript						=	0x09
+text/vnd.wap.channel						=	0x0a
+multipart/*									=	0x0b
+multipart/mixed								=	0x0c
+multipart/form-data							=	0x0d
+multipart/byteranges						=	0x0e
+multipart/alternative						=	0x0f
+application/*								=	0x10
+application/java-vm							=	0x11
+application/x-www-form-urlencoded			=	0x12
+application/x-hdmlc							=	0x13
+application/vnd.wap.wmlc					=	0x14
+application/vnd.wap.wmlscriptc				=	0x15
+application/vnd.wap.channelc				=	0x16
+application/vnd.wap.uaprof					=	0x17
+application/vnd.wap.wtls-ca-certificate		=	0x18
+application/vnd.wap.wtls-user-certificate	=	0x19
+application/x-x509-ca-cert					=	0x1a
+application/x-x509-user-cert				=	0x1b
+image/*										=	0x1c
+image/gif									=	0x1d
+image/jpeg									=	0x1e
+image/tiff									=	0x1f
+image/png									=	0x20
+image/vnd.wap.wbmp							=	0x21
+application/vnd.wap.multipart.*				=	0x22
+application/vnd.wap.multipart.mixed			=	0x23
+application/vnd.wap.multipart.form-data		=	0x24
+application/vnd.wap.multipart.byteranges	=	0x25
+application/vnd.wap.multipart.alternative	=	0x26
+application/xml								=	0x27
+text/xml									=	0x28
+application/vnd.wap.wbxml					=	0x29
+application/x-x968-cross-cert				=	0x2a
+application/x-x968-ca-cert					=	0x2b
+application/x-x968-user-cert				=	0x2c
+text/vnd.wap.si								=	0x2d
+application/vnd.wap.sic						=	0x2e
+text/vnd.wap.sl								=	0x2f
+application/vnd.wap.slc						=	0x30
+text/vnd.wap.co								=	0x31
+application/vnd.wap.coc						=	0x32
+application/vnd.wap.multipart.related		=	0x33
+application/vnd.wap.sia						=	0x34

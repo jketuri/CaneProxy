@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='windows-1252'?>
+<Context path="/iPoint" docBase="iPoint" debug="5" reloadable="true"
+         crossContext="true" swallowOutput="false">
+<Resource name="jdbc/iPoint" auth="Container" type="javax.sql.DataSource"
+               maxActive="100" maxIdle="5" maxWait="10000"
+               username="root" password="" driverClassName="com.mysql.jdbc.Driver"
+               url="jdbc:mysql://127.0.0.1/ipoint?autoReconnect=true"/>
+
+</Context>

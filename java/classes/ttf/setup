@@ -1,0 +1,1 @@
+java -cp .:./lib/ext/FI_realitymodeler_common.jar:./lib/ext/crimson.jar ttf_install

@@ -1,0 +1,6 @@
+#!/bin/sh
+JAVA_OPTS="-Djava.compiler=NONE -Dsun.lang.ClassLoader.allowArraySyntax=true -server -Xms512m"
+export LD_LIBRARY_PATH=./bin:$LD_LIBRARY_PATH
+export DYLD_LIBRARY_PATH=./bin:$DYLD_LIBRARY_PATH
+export PATH=./bin:$PATH
+java $JAVA_OPTS -classpath ./bin/FI_realitymodeler_server.jar FI.realitymodeler.server.Management "$@"

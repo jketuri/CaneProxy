@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+<xml:useBean id="busi_card" class="FI.realitymodeler.ldapbean.LdapBean">
+	<xml:setProperty name="busi_card" property="action" value="save"/>
+</xml:useBean>
+<template>
+	<do type="prev">
+		<prev/>
+	</do>
+</template>
+<card id="a">
+	<p>
+		<xml:includeIf name="busi_card" property="state" value="login">
+			Could not log in
+		</xml:includeIf>
+		<xml:excludeIf name="busi_card" property="state" value="login">
+			<xml:includeIf name="busi_card" property="result" value="saved">
+				Business card saved
+			</xml:includeIf>
+			<xml:excludeIf name="busi_card" property="result" value="saved">
+				Business card could not be saved
+			</xml:excludeIf>
+		</xml:excludeIf>
+	</p>
+</card>
+</wml>

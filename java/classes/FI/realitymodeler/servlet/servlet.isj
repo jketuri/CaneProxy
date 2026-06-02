@@ -1,0 +1,25 @@
+;;Version 1.0
+[General]
+OutputFile=D:\work\setup.class
+Copyright=Copyright (C) 1998. All rights reserved.
+BuildNumber=1998.10
+CompanyURL=http://www.nokia.com/
+ApplicationName=Europolitan Services
+CompanyName=Nokia Telecommunications
+[Welcome]
+[CheckVM]
+VMUrl=http://www.javasoft.com
+VMId1=Sun 1.1 All OS
+[Readme]
+ReadmeFile=D:\ep\readme.txt
+Title=README information
+[Target]
+DefaultDir=/EP
+[Extract]
+RootDir=D:\ep\
+TextSuffix=.txt .java 
+IgnoreSuffix=.bak .save ~ 
+[MainClass]
+MainClass1=FI.ncscst.servlet.install
+ClassPath1=classes
+BatchPath1=setup

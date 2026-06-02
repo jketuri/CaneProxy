@@ -1,0 +1,1 @@
+"%java_home%\bin\javac" %JAVAC_OPTIONS% *.java

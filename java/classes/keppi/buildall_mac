@@ -1,0 +1,164 @@
+#!/bin/sh
+
+check()
+{
+	if test "$?" != "0"
+	then
+	exit 1
+	fi
+}
+
+mkdir -p $JAVAHOME/bin
+mkdir -p $JAVAHOME/obj
+mkdir -p $JAVAHOME/debug
+rm -fv $JAVAHOME/bin/*.jnilib
+rm -fv $JAVAHOME/obj/*.o
+cd $JAVAHOME/classes/ar/com/ktulu/yenc
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/common
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler
+javac $JAVAC_OPTIONS *.java
+check
+make -fmakefile.mac
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/file
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/ftp
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/gopher
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/http
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/https
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/imap4
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/imap4s
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/ldap
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/mailto
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/msg
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/news
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/nntp
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/pop3
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/pop3s
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/resource
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/smailto
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/sms
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/smtp
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/protocol/wais
+javac $JAVAC_OPTIONS *.java
+check
+if [ -d $JAVAHOME/classes/asn1 ]
+then
+cd $JAVAHOME/classes/FI/realitymodeler/asn1
+javac $JAVAC_OPTIONS *.java
+check
+fi
+cd $JAVAHOME/classes/FI/realitymodeler/beans
+javac $JAVAC_OPTIONS *.java
+check
+if [ -d $JAVAHOME/classes/cimd ]
+then
+cd $JAVAHOME/classes/FI/realitymodeler/cimd
+javac $JAVAC_OPTIONS *.java
+check
+fi
+cd $JAVAHOME/classes/FI/realitymodeler/image
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/ldapbean
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/portalbean
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/msgbean
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/calbean
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/p2p
+javac $JAVAC_OPTIONS *.java
+check
+sh rmis
+check
+cd $JAVAHOME/classes/FI/realitymodeler/sasl
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/server
+javac $JAVAC_OPTIONS *.java
+check
+make -fmakefile.mac
+check
+if [ -d $JAVAHOME/classes/FI/realitymodeler/cellular ]
+then
+cd $JAVAHOME/classes/FI/realitymodeler/cellular
+javac $JAVAC_OPTIONS *.java
+check
+fi
+cd $JAVAHOME/classes/FI/realitymodeler/sql
+javac $JAVAC_OPTIONS *.java
+check
+sh rmis
+check
+cd $JAVAHOME/classes/FI/realitymodeler/sqlbean
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/FI/realitymodeler/xml
+javac $JAVAC_OPTIONS *.java
+check
+if [ -d $JAVAHOME/classes/busi_card ]
+then
+cd $JAVAHOME/classes/busi_card
+javac $JAVAC_OPTIONS *.java
+check
+fi
+if [ -d $JAVAHOME/classes/ttf ]
+then
+cd $JAVAHOME/classes/ttf
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes/ttf/webpages/WEB-INF/classes
+javac $JAVAC_OPTIONS *.java
+check
+fi
+cd $JAVAHOME/classes/keppi
+javac $JAVAC_OPTIONS *.java
+check
+cd $JAVAHOME/classes
+javac $JAVAC_OPTIONS *.java
+check

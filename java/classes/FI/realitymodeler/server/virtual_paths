@@ -1,0 +1,24 @@
+
+# This is an example of virtual_paths file
+
+# /~* "C:/Documents and Setting/*/public_html/"
+# /~* "/home/*"
+# /jars/* "C:/Program Files/Java/j2re1.4.2_02/lib/ext/*"
+# /images/* "D:/home/images/*"
+# /audio/* "D:/home/audio/*"
+# /own-api/images/* jdk/docs/api/images/*
+# /sun-api/images/* jdk/docs/api/images/*
+# /own-api/java.* jdk/docs/api/java.*
+# /sun-api/java.* jdk/docs/api/java.*
+# /own-api/sun.* sun-api/sun.*
+
+# Short keywords for mobile users
+
+/WAIS* "/public/Wais*?host=[host]&databases=[databases]&words=[words]"
+/INFO* "/private/News*?host=info&group=[group]&keywords=[keywords]"
+/MAIL* "/public/Mail*?host=[host]&keywords=[keywords]"
+/NEWS* "/private/News*?host=[host]&group=[group]&keywords=[keywords]"
+/WEATHER* "/public/weather*?area=[area]&days=[days]"
+/GOLF* "/public/weather/golf*?area=[area]&days=[days]"
+/FAX* "/hidden/fax*?number=[number]&name=[name]&text=[text]"
+/TONES* "/public/ringingTones*?name=[name]"

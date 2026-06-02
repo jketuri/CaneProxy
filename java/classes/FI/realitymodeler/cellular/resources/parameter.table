@@ -1,0 +1,39 @@
+
+# parameter table
+
+# parameter name		code	parameter value type	condition	context
+Basic				=	0x00	none					obligatory	authenticate
+Basic				=	0x00	none					obligatory	authorization
+q					=	0x00	q_value					obligatory	general
+charset				=	0x01	charset					obligatory	general
+level				=	0x02	version					obligatory	general
+type				=	0x03	integer					obligatory	general
+uaprof				=	0x04	untyped_value			obligatory	general
+name				=	0x05	string					obligatory	general
+filename			=	0x06	string					obligatory	general
+differences			=	0x07	field_name				obligatory	general
+padding				=	0x08	short_integer			obligatory	general
+type				=	0x09	string					optional	general
+start				=	0x0a	string					optional	general
+start-info			=	0x0b	string					optional	general
+none				=	0x00	none					optional	ranges
+bytes				=	0x01	none					optional	ranges
+no-cache			=	0x00	field_names				optional	cache_control
+no-store			=	0x01	none					optional	cache_control
+max-age				=	0x02	integer					obligatory	cache_control
+max-stale			=	0x03	integer					optional	cache_control
+min-fresh			=	0x04	integer					obligatory	cache_control
+only-if-cached		=	0x05	none					optional	cache_control
+public				=	0x06	none					optional	cache_control
+private				=	0x07	field_names				optional	cache_control
+no-transform		=	0x08	none					optional	cache_control
+must-revalidate		=	0x09	none					optional	cache_control
+proxy-revalidate	=	0x0a	none					optional	cache_control
+close				=	0x00	none					optional	connection
+gzip				=	0x00	none					optional	content_encoding
+compress			=	0x01	none					optional	content_encoding
+deflate				=	0x02	none					optional	content_encoding
+no-cache			=	0x00	none					optional	pragma
+chunked				=	0x00	none					optional	transfer_encoding
+form-data			=	0x00	none					optional	content_disposition
+attachment			=	0x01	none					optional	content_disposition

@@ -1,0 +1,49 @@
+#!/bin/sh
+
+check()
+{
+    if test "$?" != "0"
+    then
+        exit 1
+    fi
+}
+
+cd `dirname "$0"`
+check
+export LD_LIBRARY_PATH=`pwd`/bin:$LD_LIBRARY_PATH
+export DYLD_LIBRARY_PATH=`pwd`/bin:$DYLD_LIBRARY_PATH
+export PATH=`pwd`/bin:$PATH
+if test -f startup
+then
+    . ./startup
+fi
+if test "$JAVA_OPTS" = ""
+then
+JAVA_OPTS="-Dfile.encoding=UTF8 -Duser.timezone=GMT -Djava.security.auth.login.config=./conf/jaas.config -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Dsun.lang.ClassLoader.allowArraySyntax=true -server -Xms512m"
+fi
+if test "$DEBUG_OPTS" = ""
+then
+DEBUG_OPTS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=localhost:37600"
+fi
+if test "$1" = "launch"
+then
+/System/Library/Frameworks/JavaVM.framework/Versions/1.6/Home/bin/java $JAVA_OPTS -jar ./bin/FI_realitymodeler_server.jar "${@:2}"
+check
+elif test "$1" = "service"
+then
+java $JAVA_OPTS -jar ./bin/FI_realitymodeler_server.jar "${@:2}" &
+check
+RETVAL=$?
+if test "$RETVAL" != "0"
+then
+exit $RETVAL
+fi
+echo $!>KeppiProxy.pid
+elif test "$1" = "debug"
+then
+java $JAVA_OPTS $DEBUG_OPTS -Djava.library.path="$LD_LIBRARY_PATH" -jar ./bin/FI_realitymodeler_server.jar "${@:2}"
+check
+else
+java $JAVA_OPTS -Djava.library.path="$LD_LIBRARY_PATH" -jar ./bin/FI_realitymodeler_server.jar "$@"
+check
+fi

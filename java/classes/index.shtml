@@ -1,0 +1,63 @@
+<html>
+<head>
+<title>Java-based moments home page</title>
+</head>
+<body>
+<h1>Moments: "Mobile Multimedia and Entertainment Services"</h1>
+<a href="http://veppi.mm.wdss.ntc.nokia.com/">Moments</a> is part of the ACTS-procramme of the European Union.<br>
+This material is serviced via <a href="http://java.sun.com/">Java</a>-based web server. It has built in
+<a href="http://www.netscape.com/newsref/std/SSL.html">secure sockets layer</a>.
+Actual implementation of SSL is borrowed from E.A. Young and his
+<a href="http://www.psy.uq.oz.au/~ftp/Crypto/">SSLeay-library</a>.<br>
+You can access this server also in
+<a href="https://keppi.mm.wdss.ntc.nokia.com/">secure mode</a>.<br>
+Answer affirmative to all security questions in Netscape and choose it to accept ID forever.
+You need at least Netscape 3.0 for this otherwise your browser may crash.<br>
+Call this server
+<a href="keppi.html">keppi</a> (black paper).<br>
+<a href="http://www.xs4all.nl/~wichm/javmys1.html">Additional information of Java.</a><br>
+API documents of
+<a href="own-api/frame.html">own packages</a> are made with
+<a href="jdk/docs/tooldocs/win32/javadoc.html">javadoc</a>.<br>
+Look in
+<a href="http://free.rmnet.it/JIS/DigEspresso/">mirror of Digital Espresso</a>.<br>
+When tired, you can try this
+<a href="Minimal.html">Minimal</a> pseudo game. It is simpler than
+<a href="http://java.sun.com/applets/applets/TicTacToe/example1.html">Tic Tac Toe</a>.
+You need <a href="http://home.netscape.com/">Netscape</a> 2.0 browser for applets.<br>
+<a href="jdk/docs/">JDK Documentation</a><br>
+<a href="http://java.sun.com/docs/">Java Documentation in java.sun.com</a><br>
+<a href="jws/api/packages.html">Java WorkShop API</a><br>
+<a href="http://jserv.javasoft.com/products/java-server/documentation/index.html">JavaServer</a><br>
+<!--
+<a href="api/orbix/">OrbixWeb Programming Guide</a><br>
+<a href="api/ilu/manual_toc.html">Free RPC Inter-Language Unification (ILU) system</a><br>
+<a href="api/AWB/">Aglets Workbench</a><br>
+<a href="api/AWB/aglets/api-doc/packages.html">Aglets Workbench API</a><br>
+-->
+<a href="http://www.odi.com/content/products/pse/">ObjectStore persistent storage engine</a><br>
+<a href="psej/doc/">ObjectStore persistent storage engine documentation</a><br>
+<a href="jgl/doc/">Generic Collection Library for Java</a></br>
+<a href="sql1992-txt">SQL92 specification draft</a><br>
+<!--
+Call <a href="public/ClientRobot">client robot</a>.<br>
+Jump to <a href="public/ClientRobot?query=">random url</a>.<br>
+Hop in <a href="public/ClientRobot?query=&refresh=20">random urls</a>.<br>
+-->
+<form action="public/Wais" method=get>
+<input type=hidden name=frames value="">
+<input type=hidden name=host value="">
+<input type=hidden name=databases value="">
+<input type=hidden name=base value="">
+Ask wais of this server's content:
+<input type=text name=words value="">
+</form>
+<a href="public/Wais">Ask any wais server</a>.<br>
+<a href="SlideShow.html">Wander</a> in the web.<br>
+<!--
+<a href="Venus.html">Venus as a Tiff-image<br>
+-->
+<a href="Wake.html">Wake</a><br>
+<p><servlet name=counter></servlet>
+</body>
+</html>

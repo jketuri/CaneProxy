@@ -1,0 +1,36 @@
+#!/bin/bash
+
+check()
+{
+    if test "$?" != "0"
+    then
+    exit 1
+    fi
+}
+
+case "$1" in
+    -install)
+        sed -e "s%^PROGRAMDIR=.*$%PROGRAMDIR=`pwd`%" -e "s%^OPTIONSDIR=.*$%OPTIONSDIR=${HOME}%" -e "s%^USER=.*$%USER=${USER}%" <KeppiProxy >KeppiProxy.out
+        check
+        mv -v ./KeppiProxy.out /etc/rc.d/init.d/KeppiProxy
+        check
+        chmod +x /etc/rc.d/init.d/KeppiProxy
+        check
+        /sbin/chkconfig --add KeppiProxy
+        check
+        /sbin/chkconfig --level 3 KeppiProxy on
+        check
+    ;;
+    -remove)
+        /sbin/chkconfig --level 0123456 KeppiProxy off
+        check
+        /sbin/chkconfig --del KeppiProxy
+        check
+        rm -v /etc/rc.d/init.d/KeppiProxy
+        check
+    ;;
+    *)
+    echo "Usage: ./w3service {-install|-remove}"
+    exit 1
+    ;;
+esac

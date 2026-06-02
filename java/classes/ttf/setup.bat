@@ -1,0 +1,1 @@
+java -cp .;lib/ext/FI_realitymodeler_common.jar;./lib/ext/xml.jar ttf_install

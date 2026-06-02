@@ -1,0 +1,2 @@
+java -cp %javahome%\xsltc\lib\xml.jar;%javahome%\xsltc\lib\xsltc-runtime.jar;%javahome%\xsltc\lib\xsltc.jar;%javahome%\xsltc\lib\JavaClass.jar com.sun.xslt.compiler.Parser pos2html.xsl
+java -cp %javahome%\xsltc\lib\xml.jar;%javahome%\xsltc\lib\xsltc-runtime.jar;%javahome%\xsltc\lib\xsltc.jar;%javahome%\xsltc\lib\JavaClass.jar com.sun.xslt.compiler.Parser pos2wml.xsl
